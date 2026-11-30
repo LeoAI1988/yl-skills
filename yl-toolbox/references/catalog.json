@@ -1,5 +1,5 @@
 {
-  "version": "3.32.1",
+  "version": "3.33.0",
   "skills": [
     {
       "name": "yl-ai-dialogue-video",
@@ -253,8 +253,8 @@
     },
     {
       "name": "yl-media",
-      "description": "YL 自媒体统一入口。写作、朋友圈图文、定稿文章转旁白图解视频、数字分身剧情短视频、视频剪辑、封面、成片归档、平台发布、视频号与公众号采集复盘先由这里分流，并把本人文稿及复盘结果交回知识库。",
-      "version": "3.9.0",
+      "description": "YL 自媒体统一入口。写作、朋友圈图文、定稿文章转旁白图解视频、数字分身剧情短视频、视频剪辑、封面、工作场景系列海报、成片归档、平台发布、视频号与公众号采集复盘先由这里分流，并把本人文稿及复盘结果交回知识库。",
+      "version": "3.9.1",
       "category": "media",
       "role": "router",
       "license": "MIT",
@@ -417,6 +417,15 @@
       "role": "member",
       "license": "MIT",
       "subcategory": "writing"
+    },
+    {
+      "name": "yl-work-scenario-posters",
+      "description": "沿用已确认母版制作单张或一批工作场景系列海报。按编号把一个真实工作难题、场景图、解决办法、前后对比、三项课程权益和课程商品码排成可交付的竖版 PNG。",
+      "version": "1.0.0",
+      "category": "media",
+      "role": "member",
+      "license": "MIT",
+      "subcategory": "graphics"
     },
     {
       "name": "yl-write-impact-wechat",

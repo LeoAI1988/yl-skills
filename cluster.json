@@ -1,7 +1,7 @@
 {
   "name": "yl-toolbox-cluster",
-  "version": "3.32.1",
-  "date": "2026-11-27",
+  "version": "3.33.0",
+  "date": "2026-11-28",
   "skills": [
     {
       "name": "yl-ai-dialogue-video",
@@ -529,8 +529,8 @@
     },
     {
       "name": "yl-media",
-      "description": "YL 自媒体统一入口。写作、朋友圈图文、定稿文章转旁白图解视频、数字分身剧情短视频、视频剪辑、封面、成片归档、平台发布、视频号与公众号采集复盘先由这里分流，并把本人文稿及复盘结果交回知识库。",
-      "version": "3.9.0",
+      "description": "YL 自媒体统一入口。写作、朋友圈图文、定稿文章转旁白图解视频、数字分身剧情短视频、视频剪辑、封面、工作场景系列海报、成片归档、平台发布、视频号与公众号采集复盘先由这里分流，并把本人文稿及复盘结果交回知识库。",
+      "version": "3.9.1",
       "category": "media",
       "role": "router",
       "license": "MIT",
@@ -540,7 +540,7 @@
         "references/handoff.md": "5e8390dec0f00ff36c350be7c76d6422deccd7a7e6ac19f666db308db1d1ed19",
         "references/ranking.md": "184507ac58d15a1c03754086c79cec652e8b28457f73d26d48d1b184999f4774",
         "scripts/ranking.py": "056a2922363ea541f1b10a66317e7d2ed0147ce220fb125a333508bcb9ef65fc",
-        "SKILL.md": "038cb5afe8223f06ac1f12a5e8ee43ea4d81cfc76e3901c7ba63050d1dbe6fe2"
+        "SKILL.md": "79661e3d096659c9d7f9572fddcd4319d7621b2a9f9d90233169c996f190b6a5"
       }
     },
     {
@@ -791,17 +791,17 @@
     {
       "name": "yl-toolbox",
       "description": "yl 个人精选工具箱入口。用户要求使用 yl 集群、选择 yl 工具，或希望用工具箱完成任务时，按目录选择已安装的相关 Skill 并执行。具体功能可直接调用对应 yl Skill。",
-      "version": "3.12.0",
+      "version": "3.12.1",
       "category": "entry",
       "role": "router",
       "license": "MIT",
       "files": {
         "agents/openai.yaml": "cfbf826e4ebaa27cffb2a1dbf41c9105373cd4fd276108f195e86914b41aceb6",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
-        "references/catalog.json": "4d45c2ec65bfe87ebbf0f6c43442abcccea27a01cc11eaf1501577596b5e8905",
+        "references/catalog.json": "f739a041d025dcc24b82433ff19f693d6eb756b98067b78ef5eb4a730907dd23",
         "references/profile.example.json": "82f550b9808fcc1d542de37ccc7844b0bd8945f105c1df5f9c1141010378c2cb",
         "references/profile.md": "d217d0772a1c6e75815618c9c2c484a839b18199ef50c807e0e0b7686eb676df",
-        "SKILL.md": "73a56a1550a9e9154067c40ddeadf5ccbec74a358fbc8d06b1f05f9645bac668"
+        "SKILL.md": "2869b272f1144956f5d5cd94a066a2343b0d43d9f79313132a3eb52e7eb41415"
       }
     },
     {
@@ -912,6 +912,21 @@
         "references/writing-foundation.md": "f596268072b18fc573372bbbeba1a1356a7760fe81202afdcbfe8e3ed9dea637",
         "scripts/check_writing.py": "26687ac96e5f31ec63ef72b7d0995beeed1667bb23993342a882f4e0fb283ecf",
         "SKILL.md": "55de94d89c507e5714d5b2c19a7fe8950468dc7bc84731162731908c346a2a9c"
+      }
+    },
+    {
+      "name": "yl-work-scenario-posters",
+      "description": "沿用已确认母版制作单张或一批工作场景系列海报。按编号把一个真实工作难题、场景图、解决办法、前后对比、三项课程权益和课程商品码排成可交付的竖版 PNG。",
+      "version": "1.0.0",
+      "category": "media",
+      "role": "member",
+      "license": "MIT",
+      "subcategory": "graphics",
+      "files": {
+        "assets/poster.css": "1201a2140a51e243c747e6605f128372108935759bd46e489357918e211fd293",
+        "assets/poster.html": "5cdf94fe1ce9fd4109da5b795a16d9b4ef15b431486df81a9224df0fd410ef08",
+        "scripts/render.py": "2d29b6480c15653d3d20bf4180e62821cb138abc95d25bdc85fd13e6361869b3",
+        "SKILL.md": "849cc9099f0af19270864bff5cdd2c93acfb8c0d4899c87acb973119c83c7069"
       }
     },
     {

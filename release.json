@@ -1,10 +1,10 @@
 {
   "name": "yl-toolbox-cluster",
-  "version": "3.32.1",
-  "date": "2026-11-27",
+  "version": "3.33.0",
+  "date": "2026-11-28",
   "skills": {
     "yl-toolbox": {
-      "version": "3.12.0",
+      "version": "3.12.1",
       "category": "entry",
       "role": "router",
       "license": "MIT"
@@ -151,7 +151,7 @@
       "license": "MIT"
     },
     "yl-media": {
-      "version": "3.9.0",
+      "version": "3.9.1",
       "category": "media",
       "role": "router",
       "license": "MIT",
@@ -371,6 +371,13 @@
       "category": "tooling",
       "role": "member",
       "license": "MIT"
+    },
+    "yl-work-scenario-posters": {
+      "version": "1.0.0",
+      "category": "media",
+      "role": "member",
+      "license": "MIT",
+      "subcategory": "graphics"
     }
   }
 }
