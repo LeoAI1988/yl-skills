@@ -1,5 +1,5 @@
 {
-  "version": "3.33.0",
+  "version": "3.34.0",
   "skills": [
     {
       "name": "yl-ai-dialogue-video",
@@ -27,6 +27,15 @@
       "role": "member",
       "license": "MIT",
       "subcategory": "video"
+    },
+    {
+      "name": "yl-blogger-copy-track",
+      "description": "按指定博主名单扫描抖音、小红书（及配置的其他平台）窗口内高互动作品，按人归档文案 Markdown，只追加新篇。用于对标博主的定向文案跟踪与日常补扫描；不用于发布、点赞关注评论、视频号后台复盘，也不用于 X 热点选题。",
+      "version": "1.0.0",
+      "category": "media",
+      "role": "member",
+      "license": "MIT",
+      "subcategory": "research"
     },
     {
       "name": "yl-c-drive-cleanup",
@@ -253,8 +262,8 @@
     },
     {
       "name": "yl-media",
-      "description": "YL 自媒体统一入口。写作、朋友圈图文、定稿文章转旁白图解视频、数字分身剧情短视频、视频剪辑、封面、工作场景系列海报、成片归档、平台发布、视频号与公众号采集复盘先由这里分流，并把本人文稿及复盘结果交回知识库。",
-      "version": "3.9.1",
+      "description": "YL 自媒体统一入口。写作、朋友圈图文、定稿文章转旁白图解视频、数字分身剧情短视频、视频剪辑、封面、工作场景系列海报、成片归档、平台发布、视频号与公众号采集复盘、对标博主文案跟踪先由这里分流，并把本人文稿及复盘结果交回知识库。",
+      "version": "3.9.2",
       "category": "media",
       "role": "router",
       "license": "MIT",

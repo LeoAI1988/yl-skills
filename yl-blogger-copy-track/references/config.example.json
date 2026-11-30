@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "timezone": "",
+  "output_dir": "",
+  "platforms": ["douyin", "xiaohongshu"],
+  "first_scan_window_days": 14,
+  "watchlist_file": "",
+  "watchlist": [
+    {
+      "watchlist_name": "",
+      "folder_name": "",
+      "notes": "",
+      "accounts": [
+        {
+          "platform": "",
+          "display_name": "",
+          "handle": "",
+          "url": "",
+          "status": ""
+        }
+      ]
+    }
+  ]
+}

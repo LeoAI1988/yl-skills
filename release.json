@@ -1,10 +1,10 @@
 {
   "name": "yl-toolbox-cluster",
-  "version": "3.33.0",
-  "date": "2026-11-28",
+  "version": "3.34.0",
+  "date": "2026-11-30",
   "skills": {
     "yl-toolbox": {
-      "version": "3.12.1",
+      "version": "3.12.2",
       "category": "entry",
       "role": "router",
       "license": "MIT"
@@ -151,7 +151,7 @@
       "license": "MIT"
     },
     "yl-media": {
-      "version": "3.9.1",
+      "version": "3.9.2",
       "category": "media",
       "role": "router",
       "license": "MIT",
@@ -179,6 +179,13 @@
       "subcategory": "presentation"
     },
     "yl-x-topic-research": {
+      "version": "1.0.0",
+      "category": "media",
+      "role": "member",
+      "license": "MIT",
+      "subcategory": "research"
+    },
+    "yl-blogger-copy-track": {
       "version": "1.0.0",
       "category": "media",
       "role": "member",

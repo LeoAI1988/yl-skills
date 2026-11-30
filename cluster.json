@@ -1,7 +1,7 @@
 {
   "name": "yl-toolbox-cluster",
-  "version": "3.33.0",
-  "date": "2026-11-28",
+  "version": "3.34.0",
+  "date": "2026-11-30",
   "skills": [
     {
       "name": "yl-ai-dialogue-video",
@@ -12,8 +12,9 @@
       "license": "MIT",
       "subcategory": "video",
       "files": {
-        "agents/openai.yaml": "5fa6ab060f4d304254224f3af2ee6d78d7fe42d0707168aecd87e924d59fc0e5",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
+        "SKILL.md": "069785433c66de1d16bfacaad9e4d83117d9d503aaf8f254befd4ac9d4882210",
+        "agents/openai.yaml": "5fa6ab060f4d304254224f3af2ee6d78d7fe42d0707168aecd87e924d59fc0e5",
         "references/editing.md": "35f6051178e6aa120995cfed824b4add18a147d17b241ed7924f8b84c60d4eda",
         "references/generation.md": "49a2e50ce18b99762974767dddbd14df8926d93b4ec48a725143cfb3bad31909",
         "references/local-profile.md": "fa68bed0a6ba32be8bdac320de83c225d987d2cf235ea4b7bb829c761419a4b6",
@@ -21,8 +22,7 @@
         "references/story-and-prompts.md": "c62abf22b8b5f062d037e4cf4b31a4edb9f1e112d9561e0764675996b5be24c5",
         "references/timeline.md": "6259e2cdb6bbe3dbb4dd38cfc497d4dfe65469ba5c47476d04b12ffe73b5a62f",
         "scripts/dialogue_timeline.py": "b1a3e1bcfb7065dab5f307bf92d74afdffa3f2bb1dc03ef374c9feed4a54a278",
-        "scripts/test_dialogue_timeline.py": "6ab0c4d9d7e378624e11bb01a3ed1ad7fbfa49c477096e8f894a1dfe27a7c187",
-        "SKILL.md": "069785433c66de1d16bfacaad9e4d83117d9d503aaf8f254befd4ac9d4882210"
+        "scripts/test_dialogue_timeline.py": "6ab0c4d9d7e378624e11bb01a3ed1ad7fbfa49c477096e8f894a1dfe27a7c187"
       }
     },
     {
@@ -34,15 +34,15 @@
       "license": "MIT",
       "subcategory": "file-management",
       "files": {
-        "agents/openai.yaml": "5a5ea6856e3ee7073540406529d27cbcbba9927d2cd7b201a699f0be8918c747",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
+        "SKILL.md": "c703130dcfb62c5ca68a94fb03af7b1353469901d8184d88e0ac3d20ed54c9b4",
+        "SOURCE.md": "c458d412b26c2251dad53684564e0bcd7f3877e17b94e1008ff829376c45872d",
+        "agents/openai.yaml": "5a5ea6856e3ee7073540406529d27cbcbba9927d2cd7b201a699f0be8918c747",
         "references/principles.md": "0aacfaec416f66c67c21c7411e8c5e0bcefac594c3bd8172a9e8707b72b3f9e7",
         "references/specialists.md": "335591064f4eba2d389b4d622755b2203e2ade59df7ec51984b03dd961d52c7c",
         "references/tools.md": "bf3bd16e38b6c9ec149c94370d4a89883b60dea46b2f6a53ee95f67a18a0a8fb",
         "references/workflow.md": "a86599b2d5107c5907c540c07ad9525476d37eb5338c1c4baaedc29e2d11de3d",
         "scripts/entropy.py": "9d9f882a12997ab36bb3d1127251f11ce294ce610c4d28714116fdefbf2eb054",
-        "SKILL.md": "c703130dcfb62c5ca68a94fb03af7b1353469901d8184d88e0ac3d20ed54c9b4",
-        "SOURCE.md": "c458d412b26c2251dad53684564e0bcd7f3877e17b94e1008ff829376c45872d",
         "tests/test_entropy.py": "565a905a5b8fdc8e34c32c94e30ac1e6d75e214f2ac4fcf9dba24789eb578d8b"
       }
     },
@@ -60,6 +60,23 @@
       }
     },
     {
+      "name": "yl-blogger-copy-track",
+      "description": "按指定博主名单扫描抖音、小红书（及配置的其他平台）窗口内高互动作品，按人归档文案 Markdown，只追加新篇。用于对标博主的定向文案跟踪与日常补扫描；不用于发布、点赞关注评论、视频号后台复盘，也不用于 X 热点选题。",
+      "version": "1.0.0",
+      "category": "media",
+      "role": "member",
+      "license": "MIT",
+      "subcategory": "research",
+      "files": {
+        "LICENSE": "9df3d4a103986febda021858a1429904f3d26f4be349d2f0780a4583fc70eeab",
+        "SKILL.md": "5253b5557b962b7a47c4daa9464d790c989a744fea47261452897cad3f365065",
+        "agents/openai.yaml": "765a27f2381b6e837015a2d41b883ba99410da2c3ab254521d331de0b6359248",
+        "references/config.example.json": "af8cb269e232d62532c5295b144c84da19c58ab19fc3df6aa07e273bd51036a4",
+        "references/config.md": "e67af847a77c4292bbcbd28d8b38196db9f278e09f844e5023b5ef590a252702",
+        "references/delivery.md": "d560557a55b30b952913664d9b5dc4515b4e03f95eaddfe8804e3c35b3b95a4a"
+      }
+    },
+    {
       "name": "yl-c-drive-cleanup",
       "description": "排查并按授权清理 Windows C盘的可再生缓存、更新安装包、已卸载软件更新残留、临时渲染文件及完整哈希一致的重复备份，核验保留文件与实际释放空间。用户要求C盘清理、系统盘瘦身、删除圈选更新残留或继续既有C盘清单时使用；只排查不删除，不扩展到软件卸载、聊天数据或系统设置修改。",
       "version": "1.0.0",
@@ -68,10 +85,10 @@
       "license": "MIT",
       "subcategory": "file-management",
       "files": {
-        "agents/openai.yaml": "ff90daa821441c1169a5bd5a75e367bf2252a1a27dff185b8cb96c8840adfaf6",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
-        "references/windows-candidates.md": "07154d5dbbcc063d8c570ab8f8bcbd9179114df7f31ebc6d944b96659d4d969a",
-        "SKILL.md": "d6ed762a524dce0b905617b0f9fcbb0d47506ffc30086462cc83264bae88948b"
+        "SKILL.md": "d6ed762a524dce0b905617b0f9fcbb0d47506ffc30086462cc83264bae88948b",
+        "agents/openai.yaml": "ff90daa821441c1169a5bd5a75e367bf2252a1a27dff185b8cb96c8840adfaf6",
+        "references/windows-candidates.md": "07154d5dbbcc063d8c570ab8f8bcbd9179114df7f31ebc6d944b96659d4d969a"
       }
     },
     {
@@ -84,11 +101,11 @@
       "subcategory": "writing",
       "writing_foundation": "independent",
       "files": {
-        "agents/openai.yaml": "e1f725d4faac77f58787b25bb41b17fd55281506c1e4c5c6ea7796e63db43b88",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
-        "references/voice.md": "2c00ebe7b9bc92e6b7c2a115d757973132a23264cd05943c7c9aeadc9836487d",
         "SKILL.md": "59d0e74210992f8950b929084d915072bebc4a463141510aa8f85a89cc413a87",
-        "VERSION": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+        "VERSION": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
+        "agents/openai.yaml": "e1f725d4faac77f58787b25bb41b17fd55281506c1e4c5c6ea7796e63db43b88",
+        "references/voice.md": "2c00ebe7b9bc92e6b7c2a115d757973132a23264cd05943c7c9aeadc9836487d"
       }
     },
     {
@@ -100,8 +117,10 @@
       "license": "MIT",
       "subcategory": "analytics",
       "files": {
-        "agents/openai.yaml": "cdbcf1e68ddd9882404bda3202bf9f0e78db5d3386de29f649a581aa87e7a8ce",
         "LICENSE": "fe1fb4ab17f3d9b4f5a5fb3a7b0d66e56d5d37bde20d7293c566cd6df26d8818",
+        "SKILL.md": "43c9fcda510b53a7cdd9307d1894c221ea3c844ed208b97483fe5e51897c46a3",
+        "SOURCE.md": "8df89aeaa6f61643ce368c38fa058e55d991e7e83231d661fe13baa3bda4e8bb",
+        "agents/openai.yaml": "cdbcf1e68ddd9882404bda3202bf9f0e78db5d3386de29f649a581aa87e7a8ce",
         "references/capture.md": "3aca24b3e9b701636944669490c5a338333d396d64c8279626a054eccea4a8eb",
         "references/dashboard-schema.md": "3d7b5a625ec1252ddcab482410c11bb553afb2d88f6e48d1afa866bcef18bad1",
         "references/dashboard.md": "5f1e34656359fd56d16b4c229659bb7ecbdb87021ff576c6db6aea64fde5fb8b",
@@ -111,9 +130,7 @@
         "scripts/dashboard.css": "de0d2cbfe5023dd01aa1e152b25b141890269e9750028d8e916592fef0a81528",
         "scripts/dashboard.js": "d3daa23e8c688e8d3fad2d71595f78f49e02350b14b41464ce10364bfd1b424f",
         "scripts/dashboard.py": "8d656d62bbe49a30912db4bc16c231d97f093a09a5b4ef696079ba450bc095fe",
-        "scripts/summarize.py": "b0a605f102494adcd26b9f87d20b172e7fea2b23d27e85bf736b5135263c53ff",
-        "SKILL.md": "43c9fcda510b53a7cdd9307d1894c221ea3c844ed208b97483fe5e51897c46a3",
-        "SOURCE.md": "8df89aeaa6f61643ce368c38fa058e55d991e7e83231d661fe13baa3bda4e8bb"
+        "scripts/summarize.py": "b0a605f102494adcd26b9f87d20b172e7fea2b23d27e85bf736b5135263c53ff"
       }
     },
     {
@@ -125,14 +142,14 @@
       "license": "MIT",
       "subcategory": "publishing",
       "files": {
-        "agents/openai.yaml": "f9870b875fe06b30916a9d44fb091c77b5fc08622da470f813ee06f50706d89c",
         "LICENSE": "fe1fb4ab17f3d9b4f5a5fb3a7b0d66e56d5d37bde20d7293c566cd6df26d8818",
+        "SKILL.md": "4189d703201a02bc48e52061bed458c1235c71bfca476de34e38224991361d84",
+        "SOURCE.md": "440140abda34d148a36c95258ae6e0cd0d3d7368cc08735e040583c3944b89fc",
+        "agents/openai.yaml": "f9870b875fe06b30916a9d44fb091c77b5fc08622da470f813ee06f50706d89c",
         "references/checklist.md": "53fb0f184666f002a12b8d43cfa83183e0f60e2d67f97e6bdd2f2bd013a41e90",
         "references/workbench-config.example.json": "bc5a8151d0cc179fb80ec0a1d5e7ab8ecf1aef34d8ab946bc16534259f844194",
         "references/workbench.md": "75a01281d226549c9867b4d2b07c4d7ff0ac65602eecbf6a7ea1599094d270ec",
         "references/workflow.md": "a7535a9e0d598a91624f0dbb722fea28bd8196bb6c5613dcaf0e1c9a462ea418",
-        "SKILL.md": "4189d703201a02bc48e52061bed458c1235c71bfca476de34e38224991361d84",
-        "SOURCE.md": "440140abda34d148a36c95258ae6e0cd0d3d7368cc08735e040583c3944b89fc",
         "workbench/analytics-store.mjs": "3b4108f6f58a7cf941a609ddf42e67d21f7750bdf66a8f0bdd92781a10882316",
         "workbench/app.mjs": "7843962fc81513c02418b187445e167aa2cdd21c6f8cb305b61f0d86030188f4",
         "workbench/configuration.mjs": "b202f6123045238278f3ea60a4f0f5a64b49070188fdf0ea730176572eff545a",
@@ -167,17 +184,17 @@
       "license": "MIT",
       "subcategory": "video",
       "files": {
-        "agents/openai.yaml": "f911f3325e8abe3eca5cf7dd82cadea3d6adb0b09ff0e3f3f805d0207ed561f4",
         "LICENSE": "9df3d4a103986febda021858a1429904f3d26f4be349d2f0780a4583fc70eeab",
         "LICENSES/MIT.txt": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
         "NOTICE.md": "421543f519523ecc290d5c4e86c3855e184311c32801d39729a75ec160d77a17",
+        "SKILL.md": "45cca5eadeae81c7447c84378481368b050bb5fb4fb357a17b400f0bddf77818",
+        "agents/openai.yaml": "f911f3325e8abe3eca5cf7dd82cadea3d6adb0b09ff0e3f3f805d0207ed561f4",
         "references/audio.md": "28067a69b35110c6985c1a3d40cd3ffff574c05791486c0b8eb46af137af9de6",
         "references/chatcut-workflow.md": "b70e80bf4fa9810766ee9bd03f567925304a3f2a7a206633480cc4648805947c",
         "references/editorial-and-redlines.md": "5bb09db80d82a9f7930d366e06905737c03eb6d043e45f481a40c0a76a36b27c",
         "references/lessons-and-scenarios.md": "47e2d9a522e0224bf083b0eeea30a69c6b22a5776e87cefea3de71c94325eda8",
         "references/precision-and-acceptance.md": "7bd94b553571afb4bd091f721857f6fd0c7c706314c55326127c819bdf079d36",
-        "references/visual.md": "629461403d9b570ccb8bb291196e5cc15a9bca064c7b5cab061912275e8942e8",
-        "SKILL.md": "45cca5eadeae81c7447c84378481368b050bb5fb4fb357a17b400f0bddf77818"
+        "references/visual.md": "629461403d9b570ccb8bb291196e5cc15a9bca064c7b5cab061912275e8942e8"
       }
     },
     {
@@ -189,9 +206,19 @@
       "license": "Apache-2.0 AND CC-BY-4.0 AND CC-BY-SA-4.0",
       "subcategory": "writing",
       "files": {
+        "AUDIT.md": "913e2276bf06aa253c6a84a512a4100411e2a8914de31d5ec526fafec8b76b92",
+        "LICENSE": "71953e276d79b84c73ed3cca32013bc107edb58878004223b2f25a3c3c5cea3d",
+        "LICENSES/Apache-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "LICENSES/CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+        "LICENSES/CC-BY-SA-4.0.txt": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+        "LICENSES/HUMAN-WRITING-MIT.txt": "32ca81a9ae10dda7d18963c9eae733477073906b15ee498d02033c8966dbdcaa",
+        "LICENSES/WRITING-FOUNDATION-NOTICE.md": "ff4a1c4e8a99165e09f6d041f1a93db3d5f166673854ce88304bbd7ae4c6d4bd",
+        "NOTICE.md": "39dcd504bb612d3dcaf6c90b329e51d825758122f7dbb7501a61f90d4a4a3f80",
+        "README.md": "fd02a2c98efb58ba1ea8c4a311379035abca115c5b4dca67473bde4e8a4a88de",
+        "SKILL.md": "4ca2a7997ba474f7f65a88b7565d28e5a3ba1b5634c94b2058b96dcab9fcc11f",
+        "VERSION": "efdfae9d0dc9b09f9524df6c401bf7143a882469c6243bfbcb0bbeaefe9aa3c1",
         "agents/openai.yaml": "d1697ba03ab8c0b75f468e670ba18dd97481e96384d19fb45aaef91dc7347059",
         "assets/runtime-profile.json": "6fd59d787fee8c15a235f755e087378c1a89bd651d44fb4a25691230affbec67",
-        "AUDIT.md": "913e2276bf06aa253c6a84a512a4100411e2a8914de31d5ec526fafec8b76b92",
         "corpus/corpus-manifest.json": "41f728c75c1cfeb7e4486280185f91d89a441b392cf450766e9325e864c4b060",
         "corpus/originals/ru/clean/SRC-CHE-001_body.txt": "3bf6550172806fae084e933deebf3097a67edceb68fe850e9c64f429222ef95a",
         "corpus/originals/ru/clean/SRC-CHE-002_body.txt": "ede290d388ee89c0533cccad66947177fe82cb1799feef5fb1948d4df0cc87c5",
@@ -206,14 +233,6 @@
         "corpus/originals/ru/clean/SRC-CHE-011_body.txt": "a9be48e2cbc9807302d8e9522a1c58b17097c731d8a5d6e60f96f67266e6f094",
         "corpus/originals/ru/clean/SRC-CHE-013_body.txt": "14251a538aebdf6070ae50e7c45dc0caec594098e3dfed81a92938b0ac00b158",
         "corpus/source-registry.csv": "f1bf06ee16dfb8b604728c5be679d337ffbb61fd294de87ec979cc1eca1d8c78",
-        "LICENSE": "71953e276d79b84c73ed3cca32013bc107edb58878004223b2f25a3c3c5cea3d",
-        "LICENSES/Apache-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-        "LICENSES/CC-BY-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
-        "LICENSES/CC-BY-SA-4.0.txt": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
-        "LICENSES/HUMAN-WRITING-MIT.txt": "32ca81a9ae10dda7d18963c9eae733477073906b15ee498d02033c8966dbdcaa",
-        "LICENSES/WRITING-FOUNDATION-NOTICE.md": "ff4a1c4e8a99165e09f6d041f1a93db3d5f166673854ce88304bbd7ae4c6d4bd",
-        "NOTICE.md": "39dcd504bb612d3dcaf6c90b329e51d825758122f7dbb7501a61f90d4a4a3f80",
-        "README.md": "fd02a2c98efb58ba1ea8c4a311379035abca115c5b4dca67473bde4e8a4a88de",
         "references/anti-ai-extraction.md": "d0617e9f18f3c275e9e57cedd64c0fab0cf6c0823f38908b2599f3ecfd76ff76",
         "references/anti-ai-rules.md": "ec87cd24f633c5a2201967e19de0b0201bdd9529973f300f71af51ad9a7a9043",
         "references/anti-ai-source-inventory.json": "505493e377ba36523b91664176290e39bf97fd24ba20ff67496ce583648203f1",
@@ -229,9 +248,7 @@
         "scripts/load_runtime_profile.py": "2c388d3e6af0806d3b20ba9e221655639a98de1826ba05265fef91937469efe4",
         "scripts/search_corpus.py": "f57d1c6221d0b541bf74ccb1caf54ceab4995f3542e0a72bee26bc3224f44c37",
         "scripts/test_portable_install.py": "d63bdd99e96791d88f695716ce964c86cf186ae99773470d66c34f46460f1c49",
-        "scripts/verify_install.py": "ce2c271fb5624663b860dc16343825f1f46c7a56ea96a8b9c1d018d8041f2299",
-        "SKILL.md": "4ca2a7997ba474f7f65a88b7565d28e5a3ba1b5634c94b2058b96dcab9fcc11f",
-        "VERSION": "efdfae9d0dc9b09f9524df6c401bf7143a882469c6243bfbcb0bbeaefe9aa3c1"
+        "scripts/verify_install.py": "ce2c271fb5624663b860dc16343825f1f46c7a56ea96a8b9c1d018d8041f2299"
       }
     },
     {
@@ -243,13 +260,13 @@
       "license": "MIT",
       "subcategory": "video-summary",
       "files": {
-        "agents/openai.yaml": "8196080bef5fb3c7cac085e1950615c811c8bbaeb8e59226918679e485591592",
         "LICENSE": "0a9dabde6fca3a8d9010c587bc53c09cc147aa081848fbbdab9f119be3f778f8",
+        "SKILL.md": "b1cd2c3b5db94f84f75a66b0398440a3a2d172b6dd2882b92b52d9d77f477ba3",
+        "agents/openai.yaml": "8196080bef5fb3c7cac085e1950615c811c8bbaeb8e59226918679e485591592",
         "references/course-filing.md": "ee6d08606a67c9c2f32c441c800dc30c96c1db39cf9f3b3daf635ce54dbc9368",
         "references/lesson-template.md": "8076f015862ce86c19b815157d5322c9122779807bc163f20dea385842413479",
         "references/source-and-export.md": "48c2c241738a3df1a3137c01b5605b1b4da6976ebbe501efa6d18bfde100f297",
-        "scripts/export_handbook.py": "86aef4a5eea34cc4839305c80142aaa40587bc13cdcb6c83925ea7ad1212ab88",
-        "SKILL.md": "b1cd2c3b5db94f84f75a66b0398440a3a2d172b6dd2882b92b52d9d77f477ba3"
+        "scripts/export_handbook.py": "86aef4a5eea34cc4839305c80142aaa40587bc13cdcb6c83925ea7ad1212ab88"
       }
     },
     {
@@ -261,8 +278,10 @@
       "license": "MIT",
       "subcategory": "video",
       "files": {
-        "agents/openai.yaml": "4f5f62ff8b693fe3fa0c69182c2311285b9df3c25dd9b1693ca54d3a5abc653d",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
+        "SKILL.md": "f1d75ad65aad64786ec898c6c976f5700f0199db5e92facf371191c8b41579cb",
+        "SOURCE.md": "4bc55bbfbc8996a0cc31ad43e98be1caeb2df561a8c1a7083c6282aabf720f03",
+        "agents/openai.yaml": "4f5f62ff8b693fe3fa0c69182c2311285b9df3c25dd9b1693ca54d3a5abc653d",
         "references/audio.md": "2d2659d0a3e17d1db14f7aae696ffb18a37f35fdd96093569c1ebfb4397be1ce",
         "references/editorial.md": "c72f275be283f62fa59714918fc2660cfcdef141058903b34659f79eed811786",
         "references/plan.example.json": "00b2c699048ba255068eea6bebed349f03ca956414bc3589306f44178143f195",
@@ -271,9 +290,7 @@
         "scripts/course_edit.py": "31101cf4d9ab8b87994302d2ce329fea095d0385a271100ca14c6b87abecabde",
         "scripts/test_course_edit.py": "b30954eac6a00d8ba682afb41ec35b79adc4cb88f99553492463a62b573989fb",
         "scripts/test_playback_balance.py": "284bad67bebdc99370ea654379abce49be99b95b4026bce8a5d6108d4888b775",
-        "scripts/transcribe_course.py": "12dfc8ed6345d9536768bfe2a2131476d702ae548e5ac389fe1e70c6e8de2312",
-        "SKILL.md": "f1d75ad65aad64786ec898c6c976f5700f0199db5e92facf371191c8b41579cb",
-        "SOURCE.md": "4bc55bbfbc8996a0cc31ad43e98be1caeb2df561a8c1a7083c6282aabf720f03"
+        "scripts/transcribe_course.py": "12dfc8ed6345d9536768bfe2a2131476d702ae548e5ac389fe1e70c6e8de2312"
       }
     },
     {
@@ -286,15 +303,15 @@
       "subcategory": "writing",
       "writing_foundation": "independent",
       "files": {
-        "agents/openai.yaml": "082b82d8cf08f95da1ec4258bf40ad3b5e5a761b55701e611cf92d708a1af31d",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
         "LICENSES/CC-BY-4.0.txt": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
         "NOTICE.md": "266688922dc28306a5cbdd90e5a2e6bbc8603d523dc09bf99cc29ed1806ee6c9",
+        "SKILL.md": "7e1565a9595edfe04f5f5217d92e00c31c450aa837d0ffa7692fc7255e5d983e",
+        "agents/openai.yaml": "082b82d8cf08f95da1ec4258bf40ad3b5e5a761b55701e611cf92d708a1af31d",
         "references/data.md": "bade20683a4e9cce5d74a61b74ecc9d1373b0e466f656e94bcfd5b868a779436",
         "references/method.md": "f32eb8f5084aa27b567b541c9edd9f3e9cac6a28179c4ffeae6b2131b1f75e11",
         "references/voice.md": "a887e29bc178831e7a55986059381489a2e2f02586e38dbd3a2ef185ec8b2571",
         "scripts/evidence.py": "494d4dbc75e64913b572fe5b9084805bf30568dc9e8e9de3758c3a3bb3576d8d",
-        "SKILL.md": "7e1565a9595edfe04f5f5217d92e00c31c450aa837d0ffa7692fc7255e5d983e",
         "tests/test_evidence.py": "963b26734f4714dce7c66258b191656286d63806b413047afbd4fbf8f55aca17"
       }
     },
@@ -307,8 +324,9 @@
       "license": "MIT",
       "subcategory": "publishing",
       "files": {
-        "agents/openai.yaml": "d3284aeabd3c818016f74727e957eacf81b4b93387427f8a69e0d29d50ceaaa1",
         "LICENSE": "0a9dabde6fca3a8d9010c587bc53c09cc147aa081848fbbdab9f119be3f778f8",
+        "SKILL.md": "20c57af3932a7fb9a7dd827f69402798aa39d296ee08adfb0373687bf5377c86",
+        "agents/openai.yaml": "d3284aeabd3c818016f74727e957eacf81b4b93387427f8a69e0d29d50ceaaa1",
         "references/browser-checks.md": "fe76ec9f0259f038ad63165101dd176fd1dc7e7f95dd87e1cd5b4b7057f9abc0",
         "references/workbench.md": "9375b9420f585576bc0406b38023901b6c0bab4dffe1fcb6b94f8d4bdb6bc535",
         "scripts/workbench/engine.py": "985cedf7583cb6b322e19d428af8c0a631722543df0792dad6cb972e4c50b10e",
@@ -317,8 +335,7 @@
         "scripts/workbench/test_workbench.py": "f7a033b666a3d011fa01afb0fcb217d92bee7c79eb027ed8df92cd3ebd9533ba",
         "scripts/workbench/web/app.js": "a072915c801818106697f32150c9e089ef2fd09674336e53f7f71bf83e4d0dcd",
         "scripts/workbench/web/index.html": "fa61c1e549cfed8005d57fdefb304dbbb6686750d4b010d22f2564c831be7eec",
-        "scripts/workbench/web/style.css": "f1f88158090890fca50af57f66abf60d757432a4ac2fc3dab7fb062c27635bd2",
-        "SKILL.md": "20c57af3932a7fb9a7dd827f69402798aa39d296ee08adfb0373687bf5377c86"
+        "scripts/workbench/web/style.css": "f1f88158090890fca50af57f66abf60d757432a4ac2fc3dab7fb062c27635bd2"
       }
     },
     {
@@ -329,9 +346,9 @@
       "role": "router",
       "license": "MIT",
       "files": {
+        "SKILL.md": "4f925238c9ad606f59656f3867d413ad093e854648870d4e079b8ce6aff18d83",
         "references/contract.md": "ec878d3d66a71bde80833c383b8766ff3926b111060621f31174deb21cf886d2",
-        "scripts/knowledge.py": "4acda5db7f921713accd31314c32a540db8822f5776c0469d26fcbe37568bf9c",
-        "SKILL.md": "4f925238c9ad606f59656f3867d413ad093e854648870d4e079b8ce6aff18d83"
+        "scripts/knowledge.py": "4acda5db7f921713accd31314c32a540db8822f5776c0469d26fcbe37568bf9c"
       }
     },
     {
@@ -365,9 +382,9 @@
       "license": "MIT",
       "files": {
         "LICENSE": "9df3d4a103986febda021858a1429904f3d26f4be349d2f0780a4583fc70eeab",
+        "SKILL.md": "023327c2b8d0eb93ff480e49fa884b04a9724730455b11fe821e82b610a5a1b4",
         "references/protocol.md": "576eea0b6baf431050da7a21acb2ceb6f59c2c56f5e823c16dc1e742c6e19778",
-        "scripts/sync.py": "b7196712fcecb70eb58b7d56c4f9dc9263c50e2b1ea5085688f49ce5a852725d",
-        "SKILL.md": "023327c2b8d0eb93ff480e49fa884b04a9724730455b11fe821e82b610a5a1b4"
+        "scripts/sync.py": "b7196712fcecb70eb58b7d56c4f9dc9263c50e2b1ea5085688f49ce5a852725d"
       }
     },
     {
@@ -378,8 +395,8 @@
       "role": "member",
       "license": "MIT",
       "files": {
-        "references/objects.md": "0c495bb4d9c8860e544146ba9d8e0f8570043a606b48060353c075e64638fa2a",
-        "SKILL.md": "5c581e9a4a3e4850f27938f484aba67c6aa39ab81692bdb4ddf1926a395993d4"
+        "SKILL.md": "5c581e9a4a3e4850f27938f484aba67c6aa39ab81692bdb4ddf1926a395993d4",
+        "references/objects.md": "0c495bb4d9c8860e544146ba9d8e0f8570043a606b48060353c075e64638fa2a"
       }
     },
     {
@@ -401,9 +418,9 @@
       "role": "member",
       "license": "MIT",
       "files": {
+        "SKILL.md": "51cf95765e1468e3785875346eb70edbbdf983de3699d09f894eaf70ebf2b226",
         "scripts/discover_local.py": "e9246a6e0d38af0dc6c6dca6a5e97721e3b8bb96f4be61b6f360c9398d21cde6",
-        "scripts/test_discover_local.py": "565f88625395e48503029ac1762cb43df56e2e89e9a8717806cf3835728d8742",
-        "SKILL.md": "51cf95765e1468e3785875346eb70edbbdf983de3699d09f894eaf70ebf2b226"
+        "scripts/test_discover_local.py": "565f88625395e48503029ac1762cb43df56e2e89e9a8717806cf3835728d8742"
       }
     },
     {
@@ -458,10 +475,10 @@
       "role": "member",
       "license": "MIT",
       "files": {
+        "SKILL.md": "edf0864099f34d79070befd41c93296a2b0f2d5b15cc27d05bfd5f18f8c6c32c",
         "references/retrieval.md": "088f764d846cd1d6851596ba1b6252e3655ed89afca16886bdbc8a4cd446e36a",
         "scripts/requirements.txt": "8cf454764c1aa856ab66c0ad6d98cd9f3f1e08adb0218db77fe44e8628bda409",
-        "scripts/retrieval.py": "80e6bd437cd5f0eb57a9d003be2db63f9eac19545d00bbf382bfae60aeea8bd0",
-        "SKILL.md": "edf0864099f34d79070befd41c93296a2b0f2d5b15cc27d05bfd5f18f8c6c32c"
+        "scripts/retrieval.py": "80e6bd437cd5f0eb57a9d003be2db63f9eac19545d00bbf382bfae60aeea8bd0"
       }
     },
     {
@@ -472,9 +489,9 @@
       "role": "member",
       "license": "MIT",
       "files": {
+        "SKILL.md": "098432c1cda3af426d6849f224ec72678e53a9d96dc02e361e113e36567ec2bc",
         "references/connectors.md": "1cefc85681bd4f664150071ee6363ad6ff7eae167f1d2e14bafdc49ec1f90ae7",
-        "scripts/getnote_sync.py": "85281ac5b2627cb4c3e1ed15c44a45c2d95f9d8cf09e92e6d6b7fc0adebd49e8",
-        "SKILL.md": "098432c1cda3af426d6849f224ec72678e53a9d96dc02e361e113e36567ec2bc"
+        "scripts/getnote_sync.py": "85281ac5b2627cb4c3e1ed15c44a45c2d95f9d8cf09e92e6d6b7fc0adebd49e8"
       }
     },
     {
@@ -487,8 +504,8 @@
       "subcategory": "video",
       "files": {
         "LICENSE": "d3e0a3ba0d79d89d0c25707893f2afc47330b22ddb3e6f1b9743e46b2df2d817",
-        "scripts/layout.py": "bb935f1389d85bc3b1f8f0f75cf7b288afa8fe7659c16a73220df3ae441ad30d",
-        "SKILL.md": "3b7c1d5915eec9f285ce9a76300a5fdcf8b95204d3467f57e92ffbbe00a6dbea"
+        "SKILL.md": "3b7c1d5915eec9f285ce9a76300a5fdcf8b95204d3467f57e92ffbbe00a6dbea",
+        "scripts/layout.py": "bb935f1389d85bc3b1f8f0f75cf7b288afa8fe7659c16a73220df3ae441ad30d"
       }
     },
     {
@@ -500,16 +517,16 @@
       "license": "MIT",
       "subcategory": "video",
       "files": {
-        "agents/openai.yaml": "80b320eed954f1a2309353e07e7d320e9cb67a302e4e4947b2c3181316e817a7",
         "LICENSE": "9df3d4a103986febda021858a1429904f3d26f4be349d2f0780a4583fc70eeab",
         "NOTICE.md": "a56048dedc2ece072b4386faefee11d0c2bd29c30b49416c3edcd6e72190fe3f",
+        "SKILL.md": "bf7bd3cd366c360d280b2df0990fd33cf360f99cc2fefa55fbb20af47b848f46",
+        "agents/openai.yaml": "80b320eed954f1a2309353e07e7d320e9cb67a302e4e4947b2c3181316e817a7",
         "references/contracts.md": "3675bb1cedf86d7d130c9a7f7e3f243fd4173eedd836a83301a68792db9c195e",
         "references/planning.md": "bd3e2091aebcb640dc399e6e039cefd0c2abc5617a37eae9e016b1f8d379f17e",
         "references/refinement.md": "0ffaa5f1b4b202082d33beef439396e84bbf6d1341ae82429687902944afc6dc",
         "references/runtime.md": "69dd51c19e45218e941b5ad9fae274043bd68ed4cd30b5fbdbe65f7ec1c2b835",
         "scripts/multitopic.py": "47ac904e60c26a05575fae10c1bd93122822775ad6dceb40dcc996d89e9e5882",
-        "scripts/test_multitopic.py": "07ab5ae4db0158b23b4642c85886eccbd52c9c4489d53f9d0731c664d54125b7",
-        "SKILL.md": "bf7bd3cd366c360d280b2df0990fd33cf360f99cc2fefa55fbb20af47b848f46"
+        "scripts/test_multitopic.py": "07ab5ae4db0158b23b4642c85886eccbd52c9c4489d53f9d0731c664d54125b7"
       }
     },
     {
@@ -521,26 +538,26 @@
       "subcategory": "video",
       "version": "1.0.0",
       "files": {
-        "agents/openai.yaml": "63f80c68ba13fc50e8563e0806c6162768a5bb2da3b919c20df4eff30a55fefc",
         "LICENSE": "d3e0a3ba0d79d89d0c25707893f2afc47330b22ddb3e6f1b9743e46b2df2d817",
-        "references/handoff.example.json": "3fc858cf4b8301592d1074a4e7169e2d9b7bef5008ff006ee35ce4aa34c6953f",
-        "SKILL.md": "0988f38fc4b063bf0d2b2128b48e7534834d23fb46af8866b235d3b9a16de09c"
+        "SKILL.md": "0988f38fc4b063bf0d2b2128b48e7534834d23fb46af8866b235d3b9a16de09c",
+        "agents/openai.yaml": "63f80c68ba13fc50e8563e0806c6162768a5bb2da3b919c20df4eff30a55fefc",
+        "references/handoff.example.json": "3fc858cf4b8301592d1074a4e7169e2d9b7bef5008ff006ee35ce4aa34c6953f"
       }
     },
     {
       "name": "yl-media",
-      "description": "YL 自媒体统一入口。写作、朋友圈图文、定稿文章转旁白图解视频、数字分身剧情短视频、视频剪辑、封面、工作场景系列海报、成片归档、平台发布、视频号与公众号采集复盘先由这里分流，并把本人文稿及复盘结果交回知识库。",
-      "version": "3.9.1",
+      "description": "YL 自媒体统一入口。写作、朋友圈图文、定稿文章转旁白图解视频、数字分身剧情短视频、视频剪辑、封面、工作场景系列海报、成片归档、平台发布、视频号与公众号采集复盘、对标博主文案跟踪先由这里分流，并把本人文稿及复盘结果交回知识库。",
+      "version": "3.9.2",
       "category": "media",
       "role": "router",
       "license": "MIT",
       "subcategory": "entry",
       "files": {
+        "SKILL.md": "770b4220b486401d4ada5c790269c8044665484c466ca6d4d5962fb8d4cfe85d",
         "agents/openai.yaml": "0746ec31d529200f31a571ebcb5c2d9b124490384c95034c01c2ec5235b7b7d9",
         "references/handoff.md": "5e8390dec0f00ff36c350be7c76d6422deccd7a7e6ac19f666db308db1d1ed19",
         "references/ranking.md": "184507ac58d15a1c03754086c79cec652e8b28457f73d26d48d1b184999f4774",
-        "scripts/ranking.py": "056a2922363ea541f1b10a66317e7d2ed0147ce220fb125a333508bcb9ef65fc",
-        "SKILL.md": "79661e3d096659c9d7f9572fddcd4319d7621b2a9f9d90233169c996f190b6a5"
+        "scripts/ranking.py": "056a2922363ea541f1b10a66317e7d2ed0147ce220fb125a333508bcb9ef65fc"
       }
     },
     {
@@ -551,10 +568,10 @@
       "role": "member",
       "license": "MIT",
       "files": {
-        "agents/openai.yaml": "0305317f2e21f8ef2bfda4e0c306ccc46b333cea63a53fa1621080cdfd558a57",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
-        "scripts/run.py": "a2451564c0d95f93a73b76ffbd1f000466d759051fcf8fc58cc31930e0b21bcf",
-        "SKILL.md": "c8cebcd58ceb9381bac867cb0d06800259b04c2b58bf277e5445b426014535cb"
+        "SKILL.md": "c8cebcd58ceb9381bac867cb0d06800259b04c2b58bf277e5445b426014535cb",
+        "agents/openai.yaml": "0305317f2e21f8ef2bfda4e0c306ccc46b333cea63a53fa1621080cdfd558a57",
+        "scripts/run.py": "a2451564c0d95f93a73b76ffbd1f000466d759051fcf8fc58cc31930e0b21bcf"
       }
     },
     {
@@ -578,9 +595,9 @@
       "license": "MIT",
       "subcategory": "api-credits",
       "files": {
-        "agents/openai.yaml": "eb49f03be4f3fbe87f15bd29e4c80dc059a7310bd8286bb9de31059cfff0eac1",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
-        "SKILL.md": "ad2e5e04865ed4f4b88c1f57d0c345c2ed173995a1d5d8132db66d6d4414822a"
+        "SKILL.md": "ad2e5e04865ed4f4b88c1f57d0c345c2ed173995a1d5d8132db66d6d4414822a",
+        "agents/openai.yaml": "eb49f03be4f3fbe87f15bd29e4c80dc059a7310bd8286bb9de31059cfff0eac1"
       }
     },
     {
@@ -592,13 +609,13 @@
       "license": "MIT",
       "subcategory": "presentation",
       "files": {
-        "agents/openai.yaml": "83b4da1d491c5730a6d2e7aa1d60831d59aa2a5db5dc37c207984bcf4f66e512",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
+        "SKILL.md": "60d232567a7ae2a3c0857fec52c3e4be5cc228961beffb2f6348052023697108",
+        "agents/openai.yaml": "83b4da1d491c5730a6d2e7aa1d60831d59aa2a5db5dc37c207984bcf4f66e512",
         "references/design.md": "b0a25b2304985c9d01821177248b9855c3a453933aa0c841392a0193b52ee158",
         "references/revisions.md": "ea650ae2a75f993a30bde23e6d3004bcf38b2025a780e721b7a1888293fff0a4",
         "references/runtime-qa.md": "4dcabeaccab580b3f619d01db201c659dc6c3a4abee2f0308e6eb9ad7ae6d0d3",
-        "scripts/pptx_inspect.py": "2879bab7462a5c83de9dc6c7da7999e456a98fc65ede09062afec66b2539e9e4",
-        "SKILL.md": "60d232567a7ae2a3c0857fec52c3e4be5cc228961beffb2f6348052023697108"
+        "scripts/pptx_inspect.py": "2879bab7462a5c83de9dc6c7da7999e456a98fc65ede09062afec66b2539e9e4"
       }
     },
     {
@@ -610,11 +627,11 @@
       "license": "MIT",
       "subcategory": "video",
       "files": {
-        "agents/openai.yaml": "66483e84a1465d30e73ddd15219c171ac080dc2d84608430ff33d87965143966",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
+        "SKILL.md": "cd0dee06dbd34f57abd0749b26df07ab01798756426e89185a06e6bb67e3be40",
+        "agents/openai.yaml": "66483e84a1465d30e73ddd15219c171ac080dc2d84608430ff33d87965143966",
         "references/preset.md": "11040d568fd5ca22c6d16952fab85289cd82d01465331317f9934a1ac38b0b68",
-        "scripts/layout.py": "680d5613d2f2b42434bb9e09ce5df496074e4e255900419c41f31bdb05876005",
-        "SKILL.md": "cd0dee06dbd34f57abd0749b26df07ab01798756426e89185a06e6bb67e3be40"
+        "scripts/layout.py": "680d5613d2f2b42434bb9e09ce5df496074e4e255900419c41f31bdb05876005"
       }
     },
     {
@@ -625,11 +642,11 @@
       "role": "member",
       "license": "MIT",
       "files": {
-        "agents/openai.yaml": "0bc479dc489b8ca6fade9c9d19aceb7ed4fcb944d885ab314bb70b7ec524433b",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
+        "SKILL.md": "2fcf19fbe09a5df164ecd6203f044c08e978eb14015634e3897704ffe299e422",
+        "agents/openai.yaml": "0bc479dc489b8ca6fade9c9d19aceb7ed4fcb944d885ab314bb70b7ec524433b",
         "references/card.md": "e2c69d33880ad1ab9f40e901646c6ba74f9448834f7a330a1313fcb80cb77332",
-        "scripts/cases.py": "b73b1e2369084afb562c3c8567def56f358755085e67098261630959c1e03c6a",
-        "SKILL.md": "2fcf19fbe09a5df164ecd6203f044c08e978eb14015634e3897704ffe299e422"
+        "scripts/cases.py": "b73b1e2369084afb562c3c8567def56f358755085e67098261630959c1e03c6a"
       }
     },
     {
@@ -642,11 +659,12 @@
       "subcategory": "video",
       "files": {
         ".gitignore": "18b75d7bfe3dc025255659764e612bb3501334d820bc480b1ea05c655ab2f13a",
-        "agents/openai.yaml": "fa09b4d0201308e56a8101e45c525da1bd02e5b4c64f140d27e33b487436cd3c",
         "AUDIT.md": "eef96d493a4fa4ab6f5326592f7d2d92e12840e57b45f5e00f9988fb5916db26",
         "LICENSE": "9df3d4a103986febda021858a1429904f3d26f4be349d2f0780a4583fc70eeab",
         "LICENSES/MIT.txt": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
         "NOTICE.md": "64d1777649e381b2be5686de51f9c0448960d2d4a17b1cc005b495b60ff9d21f",
+        "SKILL.md": "bffc3df73204d024120c0f0362775ba3393591fbde76bc23597fda5df448717b",
+        "agents/openai.yaml": "fa09b4d0201308e56a8101e45c525da1bd02e5b4c64f140d27e33b487436cd3c",
         "references/acceptance.md": "01579b34b8ef419e653f91bb8b839fb83daf788b48372039ca39fa6f81f50dd8",
         "references/approved-example.md": "c2b97ee3b8bf4b391c52a73b8d7de7f7e70fb41a857fd73d13f90642d7349df9",
         "references/broll-workflow.md": "c5f264bb9922584b09e2331381a0cfe170118ef0f63a827cccaba0c37078b6c0",
@@ -674,7 +692,6 @@
         "scripts/validate-visual-contract.py": "ad7854b718575fcd96127991edfeae56a8955b8979a1a2f3962be96b76bec273",
         "scripts/verify_revision_contract.py": "e7a824cdbc14edb65768ec1d606ae1772ca9f23380b352ae74d18da2b7df1e67",
         "scripts/word-audit.py": "d40f96d3ab920affe3d8a79228a772f7ba4dc70250a1c7675aa9409e8c0836fc",
-        "SKILL.md": "bffc3df73204d024120c0f0362775ba3393591fbde76bc23597fda5df448717b",
         "tests/test_report_paths.py": "81a7461ff5275269f9e1295e4a3dc58d9c4bfc6bb52f5a002605e74e2f6f0354"
       }
     },
@@ -687,15 +704,15 @@
       "license": "MIT",
       "subcategory": "video",
       "files": {
-        "agents/openai.yaml": "89087ee8f69102302f71ba87c547ad853eec40eed76faf0bcb80f2c25a6b04a1",
         "LICENSE": "9df3d4a103986febda021858a1429904f3d26f4be349d2f0780a4583fc70eeab",
         "NOTICE.md": "6886e7e98bbc016534c418cbbb6d8d377bc63108cfc21442548518185b79e23a",
+        "SKILL.md": "30ada903f6ecbc14b8033e878e03bf05f2453a2fc1074bd15955d2ff6a315b05",
+        "agents/openai.yaml": "89087ee8f69102302f71ba87c547ad853eec40eed76faf0bcb80f2c25a6b04a1",
         "references/editorial.md": "6b52e3bef126fb5807c2d36abdc7dbd92b04f9b74d1c7f53cbf327b98e9f1fd6",
         "references/manifest.example.json": "08197dc34fc540cf354c477108d70435240a78bf6c70cf5fd20f464a1f415bc8",
         "references/runtime.md": "e6f29456ef86fa8fc8f9d5fec4775100d8e7fa4e7bfb1ac9751dbe08a791ee1b",
         "scripts/slicer.py": "97f7a478bd373ade17893416fd571ba2e69e5977ef5ba6826ca54511c17616a3",
         "scripts/test_slicer.py": "d83a9e49d3a3cc1c911332bd4c6b4e7f74455cb5e3e79ff037d57199bb93b73c",
-        "SKILL.md": "30ada903f6ecbc14b8033e878e03bf05f2453a2fc1074bd15955d2ff6a315b05",
         "templates/Layer.tsx": "ef1b4dddf9a38a01b92735d0fb128b3d6847dc1cd1d6b1d69e5a1d861ea0fca0",
         "templates/package.json": "8661ab9b0dc96e46e9b1b6ee7cd1691db488d87d3bdff11b9eba2589d125e099",
         "templates/render-layers.mjs": "5b89d106727507947c28fa429a8b41a2e4386aae3ec37a5b4ec0b7052340ca93"
@@ -710,11 +727,11 @@
       "license": "MIT",
       "subcategory": "analytics",
       "files": {
-        "agents/openai.yaml": "a60dabbb4e464f3076a2dd4e80fc9a0edfdf28fb23bd71abeb913e30423b1c53",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
+        "SKILL.md": "77bd55f4a4ce0ba475478d66e4f095d89a9454b3e9802cbe74514753d2d62b84",
+        "agents/openai.yaml": "a60dabbb4e464f3076a2dd4e80fc9a0edfdf28fb23bd71abeb913e30423b1c53",
         "references/contract.md": "8df92d59723ea3d6b7c1dd0ddb1e734c2c691760e3276f9c268284f4167c7857",
-        "scripts/workflow.py": "b9391fb164a3025f0ad223856cd736377f5854cddd6f967f632322e217825905",
-        "SKILL.md": "77bd55f4a4ce0ba475478d66e4f095d89a9454b3e9802cbe74514753d2d62b84"
+        "scripts/workflow.py": "b9391fb164a3025f0ad223856cd736377f5854cddd6f967f632322e217825905"
       }
     },
     {
@@ -726,11 +743,12 @@
       "license": "MIT",
       "subcategory": "video",
       "files": {
+        "AUDIT.md": "d03be604ac7583f4491adf3dfe942f2d4d862c4a0fdd634f00b56eb8db150cad",
+        "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
+        "SKILL.md": "818cfdef4378ea758c501e927f643fc93e7cf7900bf4886435a6d46056a6ebd9",
         "agents/openai.yaml": "821d0e3ed9cb5b340dfb54d6863924ecbc4a899f3930ccb2bde50055a11413f6",
         "assets/background-black-yellow-tech-v2.png": "ee53e201a98d2fa9ad66f118f80c8ae1999f6781728c54bb220bd1dd311cb1c2",
         "assets/fixed-portrait-layout-reference.svg": "f8620edf5afab3e7ceaa8c8e6918285088220b4ef2b47cb4ee93dda20295dc9b",
-        "AUDIT.md": "d03be604ac7583f4491adf3dfe942f2d4d862c4a0fdd634f00b56eb8db150cad",
-        "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
         "references/asset-prompts.md": "3f6e4604ebccd3948ef210c215079e157894bb9a3e0945b2809baec8228ee476",
         "references/bold-mode.md": "646a58aad32af1f29e7e28a97a8821e175f49428c59dd5d0e445e5acd2d97a86",
         "references/fixed-portrait-layout.md": "cdb8c797a4bcbd653e897da0a94d38546853fa4bed9c28feadbdd205df7cf1b3",
@@ -753,8 +771,7 @@
         "scripts/test_fixed_portrait.py": "0692c3c7d33c06c0b491654d30d32d7471cfbce6f86c9398d9ec417378484f7d",
         "scripts/test_scene_cover.py": "4d6090c924c935bae985d165feb9f90fc287e6b4d162887c27147fb5e5364d61",
         "scripts/validate_bold_cover.py": "14cf707db32a7ba1067df18455d1e206866116e236055e484b7996233d7c7518",
-        "scripts/validate_translucent_cover.py": "7ea25801ba8e9189b3e3cae640ad8aa947e0a2f98831f6df57e1bfeacc9f68e6",
-        "SKILL.md": "818cfdef4378ea758c501e927f643fc93e7cf7900bf4886435a6d46056a6ebd9"
+        "scripts/validate_translucent_cover.py": "7ea25801ba8e9189b3e3cae640ad8aa947e0a2f98831f6df57e1bfeacc9f68e6"
       }
     },
     {
@@ -765,9 +782,9 @@
       "role": "member",
       "license": "MIT",
       "files": {
-        "agents/openai.yaml": "1d9d23ece415ad9a321d30d2b5f084cdb6aeb17b8028319278ae10ac9eb5d42b",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
-        "SKILL.md": "8a3d1471dfe6d856bfaca2edf254917541663a1b60fa2b6d40f1120fde674b75"
+        "SKILL.md": "8a3d1471dfe6d856bfaca2edf254917541663a1b60fa2b6d40f1120fde674b75",
+        "agents/openai.yaml": "1d9d23ece415ad9a321d30d2b5f084cdb6aeb17b8028319278ae10ac9eb5d42b"
       }
     },
     {
@@ -778,30 +795,30 @@
       "role": "member",
       "license": "MIT",
       "files": {
-        "agents/openai.yaml": "8da7d9256cc0e92efcf468acd87f6a4ce75c81bb455d3111408f65938810b12a",
         "LICENSE": "d3e0a3ba0d79d89d0c25707893f2afc47330b22ddb3e6f1b9743e46b2df2d817",
         "README.md": "e48f1dcbac3fda5c7cf3245c721678ffb327d08fadb26f362b11c8f06a0d26f5",
-        "scripts/cluster_install.py": "9c72a161d4910d2fe6b43872694130bbd50dc41909aee1dcaf2a9097dd262ffa",
-        "scripts/sync.py": "11cf00dba8ccb26ffbf544620bda13a5eac3777f9fb486d89d9b7aae192e6420",
         "SKILL.md": "ad6bc4bfa257ca3b282d9e0775423b8ea38286456dece366ea98e02827750eae",
         "SOURCE.md": "4d9a9c142a990ed81372b911e0a3952e8c347106ac17f9d2c552db66ee2679e3",
-        "VERSION": "f34306bb50e2d2ec59c788b9013c5ac682ef7f7f69345a3e957e38c0b6ba2fdd"
+        "VERSION": "f34306bb50e2d2ec59c788b9013c5ac682ef7f7f69345a3e957e38c0b6ba2fdd",
+        "agents/openai.yaml": "8da7d9256cc0e92efcf468acd87f6a4ce75c81bb455d3111408f65938810b12a",
+        "scripts/cluster_install.py": "9c72a161d4910d2fe6b43872694130bbd50dc41909aee1dcaf2a9097dd262ffa",
+        "scripts/sync.py": "11cf00dba8ccb26ffbf544620bda13a5eac3777f9fb486d89d9b7aae192e6420"
       }
     },
     {
       "name": "yl-toolbox",
       "description": "yl 个人精选工具箱入口。用户要求使用 yl 集群、选择 yl 工具，或希望用工具箱完成任务时，按目录选择已安装的相关 Skill 并执行。具体功能可直接调用对应 yl Skill。",
-      "version": "3.12.1",
+      "version": "3.12.2",
       "category": "entry",
       "role": "router",
       "license": "MIT",
       "files": {
-        "agents/openai.yaml": "cfbf826e4ebaa27cffb2a1dbf41c9105373cd4fd276108f195e86914b41aceb6",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
-        "references/catalog.json": "f739a041d025dcc24b82433ff19f693d6eb756b98067b78ef5eb4a730907dd23",
-        "references/profile.example.json": "82f550b9808fcc1d542de37ccc7844b0bd8945f105c1df5f9c1141010378c2cb",
-        "references/profile.md": "d217d0772a1c6e75815618c9c2c484a839b18199ef50c807e0e0b7686eb676df",
-        "SKILL.md": "2869b272f1144956f5d5cd94a066a2343b0d43d9f79313132a3eb52e7eb41415"
+        "SKILL.md": "faf0ff88d5d817232ebb0afe7f4b5b8b283a5648a4419d6b6773d088b1bb7017",
+        "agents/openai.yaml": "cfbf826e4ebaa27cffb2a1dbf41c9105373cd4fd276108f195e86914b41aceb6",
+        "references/catalog.json": "fdc3dc513edde27ead588b3144811c7e630ee8bf0a3249c77cab2f45c52cbc77",
+        "references/profile.example.json": "c2efb87cbb0070847c9f1b5d847c6fcdb27f9281512e5f9adfc838a08b19ee60",
+        "references/profile.md": "e49a041935b49b01d3af1c0d3bca6f4c37a7b8a71ae6de1dd010c191bd7d1ca4"
       }
     },
     {
@@ -813,9 +830,9 @@
       "license": "MIT",
       "subcategory": "video",
       "files": {
-        "agents/openai.yaml": "a5c2d9bb011cdc991704f37f823de329267d181e57f873c13950d90a07af56d3",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
-        "SKILL.md": "774b7d397c8b4274b4423e9360717b8921404ad035a113398d2947d4afd171be"
+        "SKILL.md": "774b7d397c8b4274b4423e9360717b8921404ad035a113398d2947d4afd171be",
+        "agents/openai.yaml": "a5c2d9bb011cdc991704f37f823de329267d181e57f873c13950d90a07af56d3"
       }
     },
     {
@@ -827,15 +844,15 @@
       "license": "MIT",
       "subcategory": "video",
       "files": {
-        "agents/openai.yaml": "89720ea5c443b172d43b6597d0b88a0eef4cf3d9bee70b08188a3b31ac2bb1a4",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
+        "SKILL.md": "e029a4d6ceecb561a5130400a3c091e1a2bbabff796f5430c8db47bb5efdeafe",
+        "SOURCE.md": "5588235b7b79defd3e64216931e4e9a0409055403694394c4751d53b0451681b",
+        "agents/openai.yaml": "89720ea5c443b172d43b6597d0b88a0eef4cf3d9bee70b08188a3b31ac2bb1a4",
         "references/completion-cleanup.md": "9f8bb1fcc534faa0993d0145c6aa9c85534db09db9457f0a2bf4d713fabe9f15",
         "references/file-plan.md": "5d4841e3e4b4eb9bdec5f01c6c809eb224e31bdc7dbbef657953b2f751b14adf",
         "references/knowledge-handoff.md": "78fd6630429302be00507d2c86df7612307f9375861511e50d1b5085bafab03d",
         "scripts/archive_files.py": "e605552bdfe27e259f5128592c38ed095eb79e5258422859fbb06bd5154463cd",
-        "scripts/verify_knowledge_handoff.py": "7d0280d3255fbea7f9182fecaa1b2a7734f8567599680540d53ee4becfa36713",
-        "SKILL.md": "e029a4d6ceecb561a5130400a3c091e1a2bbabff796f5430c8db47bb5efdeafe",
-        "SOURCE.md": "5588235b7b79defd3e64216931e4e9a0409055403694394c4751d53b0451681b"
+        "scripts/verify_knowledge_handoff.py": "7d0280d3255fbea7f9182fecaa1b2a7734f8567599680540d53ee4becfa36713"
       }
     },
     {
@@ -848,9 +865,9 @@
       "subcategory": "video",
       "files": {
         "LICENSE": "9df3d4a103986febda021858a1429904f3d26f4be349d2f0780a4583fc70eeab",
+        "SKILL.md": "4937aeba028336d8166df96c7d30e05396a6be0dc39cbd6997518c0cf9d8ae02",
         "references/emphasis-motion.md": "dc7ee700771746e61f0ff5ee34caee33a5bc8eb71c75158ad32cad820a062899",
         "scripts/render-emphasis-overlays.py": "8f3719f30cf87ab911d142c5467bf19d0c1cbf0d51405ff0e6afa19ca16e5a3f",
-        "SKILL.md": "4937aeba028336d8166df96c7d30e05396a6be0dc39cbd6997518c0cf9d8ae02",
         "tests/test_motion.py": "da16720b506dd2c1a94c2300851966759b60f4aea659bd3609d2cd4b6aa87901"
       }
     },
@@ -863,13 +880,13 @@
       "subcategory": "video",
       "version": "1.0.0",
       "files": {
-        "agents/openai.yaml": "c2906a1046970fe1fa6800c9bfa23bc0ab522e3992af0f1c2bfd719b7afaa778",
         "LICENSE": "d3e0a3ba0d79d89d0c25707893f2afc47330b22ddb3e6f1b9743e46b2df2d817",
+        "SKILL.md": "8898917c0398cc2b8134b49be1333ad9b4826658b224892c8d6b945c7a5d4a82",
+        "agents/openai.yaml": "c2906a1046970fe1fa6800c9bfa23bc0ab522e3992af0f1c2bfd719b7afaa778",
         "references/landscape.md": "a0d41ddf4795b8ebf1425254c4267a63dd2877d58bf1abeb52e39bbae63d1460",
         "references/portrait.md": "9270e4e38ea1c460b0a60602ccb5c395130606efba794e0deddf48413e995393",
         "scripts/layout.py": "4f38cf79b477f6c1cfb72323cb0777139f774d9034084181e57fb14b2f1aac28",
-        "scripts/validate-visual-contract.py": "0520880526ad9847fafdb568024b70417ceb9c4a9a479ac32a0e5199e93b1015",
-        "SKILL.md": "8898917c0398cc2b8134b49be1333ad9b4826658b224892c8d6b945c7a5d4a82"
+        "scripts/validate-visual-contract.py": "0520880526ad9847fafdb568024b70417ceb9c4a9a479ac32a0e5199e93b1015"
       }
     },
     {
@@ -881,15 +898,15 @@
       "license": "MIT",
       "subcategory": "video",
       "files": {
-        "agents/openai.yaml": "f31e248d9df781b61637254f7e1bff5654ef477500ea6cc646f69158ddf99d39",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
+        "SKILL.md": "ef91450bfa952701c7cd42782985e6ac7fbf66342a142fd664b1739d834122a9",
+        "SOURCE.md": "5d475414036f140270d43719dd2be20bc4fcf5c6bf6adf8a2acfed126b61f838",
+        "agents/openai.yaml": "f31e248d9df781b61637254f7e1bff5654ef477500ea6cc646f69158ddf99d39",
         "references/plan.md": "04dc23b1a48145de382fb3b209d8fee15bd4ed0afd87a0aabd1a07c46c2e0daf",
         "scripts/paginate.py": "fa68b408abfc9c93772c69ef79f7af35e69c4e9b1e5d1e3176480c0811323605",
         "scripts/render_mix.py": "48ec6ed251621c6ec9807bb90e14a6c7e064f03619d878b5b7a10f120c970fd8",
         "scripts/test_pagination.py": "943eff50d9b2676eefd30740ef425a0bacee7e5f74b2aecdd26bb0b1a4bc81b6",
-        "scripts/test_render_mix.py": "a453e2eaa116f3fb093cc8ddf8fd93e71580bfdf7b4b9c6e601724a2e675cf15",
-        "SKILL.md": "ef91450bfa952701c7cd42782985e6ac7fbf66342a142fd664b1739d834122a9",
-        "SOURCE.md": "5d475414036f140270d43719dd2be20bc4fcf5c6bf6adf8a2acfed126b61f838"
+        "scripts/test_render_mix.py": "a453e2eaa116f3fb093cc8ddf8fd93e71580bfdf7b4b9c6e601724a2e675cf15"
       }
     },
     {
@@ -901,17 +918,17 @@
       "license": "MIT",
       "subcategory": "writing",
       "files": {
-        "agents/openai.yaml": "71efeca6d6c24fd6940a3448e0ced3be2d7f1ab2cb6083c8ac34bc5c6a6d7710",
         "LICENSE": "140e0f693db0a63ff98f48039e3a88ce8e12df94e81e1351dd9d2bd3d0490d4a",
         "LICENSES/HUMAN-WRITING-MIT.txt": "32ca81a9ae10dda7d18963c9eae733477073906b15ee498d02033c8966dbdcaa",
         "LICENSES/WRITING-FOUNDATION-NOTICE.md": "ff4a1c4e8a99165e09f6d041f1a93db3d5f166673854ce88304bbd7ae4c6d4bd",
+        "SKILL.md": "55de94d89c507e5714d5b2c19a7fe8950468dc7bc84731162731908c346a2a9c",
+        "agents/openai.yaml": "71efeca6d6c24fd6940a3448e0ced3be2d7f1ab2cb6083c8ac34bc5c6a6d7710",
         "references/anti-ai-extraction.md": "d0617e9f18f3c275e9e57cedd64c0fab0cf6c0823f38908b2599f3ecfd76ff76",
         "references/anti-ai-rules.md": "ec87cd24f633c5a2201967e19de0b0201bdd9529973f300f71af51ad9a7a9043",
         "references/anti-ai-source-inventory.json": "505493e377ba36523b91664176290e39bf97fd24ba20ff67496ce583648203f1",
         "references/image-workflow.md": "9e54e86913ca43d0c3a03012b5b831bd834b999597792feab4b82bb13d681dd3",
         "references/writing-foundation.md": "f596268072b18fc573372bbbeba1a1356a7760fe81202afdcbfe8e3ed9dea637",
-        "scripts/check_writing.py": "26687ac96e5f31ec63ef72b7d0995beeed1667bb23993342a882f4e0fb283ecf",
-        "SKILL.md": "55de94d89c507e5714d5b2c19a7fe8950468dc7bc84731162731908c346a2a9c"
+        "scripts/check_writing.py": "26687ac96e5f31ec63ef72b7d0995beeed1667bb23993342a882f4e0fb283ecf"
       }
     },
     {
@@ -923,10 +940,10 @@
       "license": "MIT",
       "subcategory": "graphics",
       "files": {
+        "SKILL.md": "849cc9099f0af19270864bff5cdd2c93acfb8c0d4899c87acb973119c83c7069",
         "assets/poster.css": "1201a2140a51e243c747e6605f128372108935759bd46e489357918e211fd293",
         "assets/poster.html": "5cdf94fe1ce9fd4109da5b795a16d9b4ef15b431486df81a9224df0fd410ef08",
-        "scripts/render.py": "2d29b6480c15653d3d20bf4180e62821cb138abc95d25bdc85fd13e6361869b3",
-        "SKILL.md": "849cc9099f0af19270864bff5cdd2c93acfb8c0d4899c87acb973119c83c7069"
+        "scripts/render.py": "2d29b6480c15653d3d20bf4180e62821cb138abc95d25bdc85fd13e6361869b3"
       }
     },
     {
@@ -938,11 +955,14 @@
       "license": "MIT",
       "subcategory": "writing",
       "files": {
-        "agents/openai.yaml": "82d067b91e7ea95979cbd3f8bf21ddf8f96179629b6fcb3a1fbd774d66806a85",
         "AUDIT.md": "aa38f8d9ccc83bd57d14b1d234609ecb199d50d97e5d82f172e16aaae15c862d",
         "LICENSE": "140e0f693db0a63ff98f48039e3a88ce8e12df94e81e1351dd9d2bd3d0490d4a",
         "LICENSES/HUMAN-WRITING-MIT.txt": "32ca81a9ae10dda7d18963c9eae733477073906b15ee498d02033c8966dbdcaa",
         "LICENSES/WRITING-FOUNDATION-NOTICE.md": "ff4a1c4e8a99165e09f6d041f1a93db3d5f166673854ce88304bbd7ae4c6d4bd",
+        "SKILL.md": "387103df6e271768df1742f94028ac158aea324b4efba1dfe26d6930b15023cf",
+        "SOURCE.md": "a20d73aa93b8fdf4d6e40b14d2642d1342abddbf757784e6648eb201a8fcec87",
+        "VERSION": "6f878e7ace09acc8bd149b653ab56023ca49d46d90c3a0844756d3914780c5f3",
+        "agents/openai.yaml": "82d067b91e7ea95979cbd3f8bf21ddf8f96179629b6fcb3a1fbd774d66806a85",
         "references/anti-ai-extraction.md": "d0617e9f18f3c275e9e57cedd64c0fab0cf6c0823f38908b2599f3ecfd76ff76",
         "references/anti-ai-rules.md": "ec87cd24f633c5a2201967e19de0b0201bdd9529973f300f71af51ad9a7a9043",
         "references/anti-ai-source-inventory.json": "505493e377ba36523b91664176290e39bf97fd24ba20ff67496ce583648203f1",
@@ -956,12 +976,9 @@
         "scripts/check_writing.py": "26687ac96e5f31ec63ef72b7d0995beeed1667bb23993342a882f4e0fb283ecf",
         "scripts/validate-wechat-article.mjs": "8171a1d9aafd6d179f165d5b75c5010ca9de1b195c7a0a101f1b58fe0cfa9f11",
         "scripts/wechat_draft.py": "cc3afea1911479f1b114f3076bddcbe72c86d5adc913b5fc093d94c376dd49fa",
-        "SKILL.md": "387103df6e271768df1742f94028ac158aea324b4efba1dfe26d6930b15023cf",
-        "SOURCE.md": "a20d73aa93b8fdf4d6e40b14d2642d1342abddbf757784e6648eb201a8fcec87",
         "tests/build-wechat-html.test.mjs": "37144dc903899bf89e9ca1a2d8ac1eb36bdd5cf5c1bed30bbaa7d378376bc95f",
         "tests/test_wechat_draft.py": "cd79a44144b8c2abfbcde69933e0dfcc1748aa4d565000ea453a3ac459f66c11",
-        "tests/validate-wechat-article.test.mjs": "17780898c601a94841ccfab3c3b9eb5a9a10fb743d7d72cd9166c2eaf65d5737",
-        "VERSION": "6f878e7ace09acc8bd149b653ab56023ca49d46d90c3a0844756d3914780c5f3"
+        "tests/validate-wechat-article.test.mjs": "17780898c601a94841ccfab3c3b9eb5a9a10fb743d7d72cd9166c2eaf65d5737"
       }
     },
     {
@@ -973,11 +990,14 @@
       "license": "MIT",
       "subcategory": "writing",
       "files": {
-        "agents/openai.yaml": "400f376eeeed1972d3532b0cb400f6b89aec551f002a7da5a31e25a92901581a",
         "AUDIT.md": "27adc6c3a06f30d94afd6b28f3827bbf558db34f6c5f1ff1d0171803a1be2ab0",
         "LICENSE": "140e0f693db0a63ff98f48039e3a88ce8e12df94e81e1351dd9d2bd3d0490d4a",
         "LICENSES/HUMAN-WRITING-MIT.txt": "32ca81a9ae10dda7d18963c9eae733477073906b15ee498d02033c8966dbdcaa",
         "LICENSES/WRITING-FOUNDATION-NOTICE.md": "ff4a1c4e8a99165e09f6d041f1a93db3d5f166673854ce88304bbd7ae4c6d4bd",
+        "SKILL.md": "5bc6a7b00f547be580880baffe71cf97c41334b2f3305ff9431bc59da9bd3d9f",
+        "SOURCE.md": "01042e0f971131c7fa0fb586cc9f2dc3fc3e38bcc2cf6eab47b76c60cb32edfd",
+        "VERSION": "6f878e7ace09acc8bd149b653ab56023ca49d46d90c3a0844756d3914780c5f3",
+        "agents/openai.yaml": "400f376eeeed1972d3532b0cb400f6b89aec551f002a7da5a31e25a92901581a",
         "references/anti-ai-extraction.md": "d0617e9f18f3c275e9e57cedd64c0fab0cf6c0823f38908b2599f3ecfd76ff76",
         "references/anti-ai-rules.md": "ec87cd24f633c5a2201967e19de0b0201bdd9529973f300f71af51ad9a7a9043",
         "references/anti-ai-source-inventory.json": "505493e377ba36523b91664176290e39bf97fd24ba20ff67496ce583648203f1",
@@ -991,10 +1011,7 @@
         "references/writing-foundation.md": "f596268072b18fc573372bbbeba1a1356a7760fe81202afdcbfe8e3ed9dea637",
         "scripts/check_article.py": "74201742f90f261ae1a3982e02ee69e28577b18d08e52cf7618b62c7e4608275",
         "scripts/check_writing.py": "26687ac96e5f31ec63ef72b7d0995beeed1667bb23993342a882f4e0fb283ecf",
-        "SKILL.md": "5bc6a7b00f547be580880baffe71cf97c41334b2f3305ff9431bc59da9bd3d9f",
-        "SOURCE.md": "01042e0f971131c7fa0fb586cc9f2dc3fc3e38bcc2cf6eab47b76c60cb32edfd",
-        "tests/test_check_article.py": "9919e151cd66669b93b276824b315299e2a60a6a74dc6aaa4fef433f00c826d4",
-        "VERSION": "6f878e7ace09acc8bd149b653ab56023ca49d46d90c3a0844756d3914780c5f3"
+        "tests/test_check_article.py": "9919e151cd66669b93b276824b315299e2a60a6a74dc6aaa4fef433f00c826d4"
       }
     },
     {
@@ -1006,19 +1023,19 @@
       "license": "MIT",
       "subcategory": "writing",
       "files": {
-        "agents/openai.yaml": "a316d7b13109b438424fcff3e3454f25f7bd65fe6f2eb8d2ddcb1807d0e92c46",
         "AUDIT.md": "727652e9dc8966010a37fc6db63b7b5ae09fc8d012c49ba352ad6940eb2fe5bb",
         "LICENSE": "140e0f693db0a63ff98f48039e3a88ce8e12df94e81e1351dd9d2bd3d0490d4a",
         "LICENSES/HUMAN-WRITING-MIT.txt": "32ca81a9ae10dda7d18963c9eae733477073906b15ee498d02033c8966dbdcaa",
         "LICENSES/WRITING-FOUNDATION-NOTICE.md": "ff4a1c4e8a99165e09f6d041f1a93db3d5f166673854ce88304bbd7ae4c6d4bd",
+        "SKILL.md": "cb18f53699bf695a76caf13dc7e739d99eb59ea2b6ac316860b51bfad0d179af",
+        "VERSION": "0440f5eb5f159ba0883d6b6aac944acfff13ea518badc27f79830cc8ef31cb05",
+        "agents/openai.yaml": "a316d7b13109b438424fcff3e3454f25f7bd65fe6f2eb8d2ddcb1807d0e92c46",
         "references/anti-ai-extraction.md": "d0617e9f18f3c275e9e57cedd64c0fab0cf6c0823f38908b2599f3ecfd76ff76",
         "references/anti-ai-rules.md": "ec87cd24f633c5a2201967e19de0b0201bdd9529973f300f71af51ad9a7a9043",
         "references/anti-ai-source-inventory.json": "505493e377ba36523b91664176290e39bf97fd24ba20ff67496ce583648203f1",
         "references/source-snapshot.json": "2bc569573f0aae01fc25842005f8dc2110865195fde28266cfb03d6fc0d103e3",
         "references/writing-foundation.md": "f596268072b18fc573372bbbeba1a1356a7760fe81202afdcbfe8e3ed9dea637",
-        "scripts/check_writing.py": "26687ac96e5f31ec63ef72b7d0995beeed1667bb23993342a882f4e0fb283ecf",
-        "SKILL.md": "cb18f53699bf695a76caf13dc7e739d99eb59ea2b6ac316860b51bfad0d179af",
-        "VERSION": "0440f5eb5f159ba0883d6b6aac944acfff13ea518badc27f79830cc8ef31cb05"
+        "scripts/check_writing.py": "26687ac96e5f31ec63ef72b7d0995beeed1667bb23993342a882f4e0fb283ecf"
       }
     },
     {
@@ -1030,10 +1047,10 @@
       "license": "MIT",
       "subcategory": "research",
       "files": {
-        "agents/openai.yaml": "0425edf2a4ff65fc55dabd0b8dbd801b37edee9e37aacbe0f9e222f6c013bfb4",
         "LICENSE": "9df3d4a103986febda021858a1429904f3d26f4be349d2f0780a4583fc70eeab",
-        "references/delivery.md": "01af59d3d7c230d71b8a3dedc6206c7032a5c098f015540f8c3629f57f030681",
-        "SKILL.md": "6d9866313841da45383caea96eaff9c881c7446d12b5910025b0941135a1c456"
+        "SKILL.md": "6d9866313841da45383caea96eaff9c881c7446d12b5910025b0941135a1c456",
+        "agents/openai.yaml": "0425edf2a4ff65fc55dabd0b8dbd801b37edee9e37aacbe0f9e222f6c013bfb4",
+        "references/delivery.md": "01af59d3d7c230d71b8a3dedc6206c7032a5c098f015540f8c3629f57f030681"
       }
     },
     {
@@ -1045,8 +1062,9 @@
       "license": "MIT",
       "subcategory": "publishing",
       "files": {
-        "agents/openai.yaml": "b07735326f5da2b05bb5f74361115a5dcd2c3fedb344032dbd7b8a68e2c6ef2c",
         "LICENSE": "0a9dabde6fca3a8d9010c587bc53c09cc147aa081848fbbdab9f119be3f778f8",
+        "SKILL.md": "7b966d28cfff3e54617979b4bb4f2070fc05b50b92c8090d7153c4e56961917e",
+        "agents/openai.yaml": "b07735326f5da2b05bb5f74361115a5dcd2c3fedb344032dbd7b8a68e2c6ef2c",
         "references/browser-checks.md": "fd86efdd342339a633c7dc2129f08ce8d89632ff89d425671502d3df2b2f56e0",
         "references/platform-rules.md": "84bd022b080c2e8ddd467604097a5b41c9850422207e73cf4d7ec9370ea5c337",
         "references/workbench.md": "b4ef9fcced9c14ce3fb0101e8d66594d7dbefe4ced6193766c5fa4b22566fd43",
@@ -1071,8 +1089,7 @@
         "scripts/workbench/web/batch.js": "8034071c1b04f47a42092952c3666c9bd9181bef93eff12ba8cbde7b2d676b1d",
         "scripts/workbench/web/index.html": "b332650d64d9ef9c9bbfde55b82b347cde3f3177c81867445f47f317122165ef",
         "scripts/workbench/web/jobs.js": "802d7a0485fab298d4074f78520969f3c0434ee653660c7ce9c3bcd54dc3506a",
-        "scripts/workbench/web/style.css": "fbd00e655c5b1d7e7886599b0876d6c532defb72ad44fcd5a2e07c7cb30be611",
-        "SKILL.md": "7b966d28cfff3e54617979b4bb4f2070fc05b50b92c8090d7153c4e56961917e"
+        "scripts/workbench/web/style.css": "fbd00e655c5b1d7e7886599b0876d6c532defb72ad44fcd5a2e07c7cb30be611"
       }
     },
     {
@@ -1084,10 +1101,10 @@
       "license": "MIT",
       "subcategory": "research",
       "files": {
-        "agents/openai.yaml": "1fed0e4d9c60ae0524618790f0720d19d819b1c47f47d85c6174e0e63d28577c",
         "LICENSE": "9df3d4a103986febda021858a1429904f3d26f4be349d2f0780a4583fc70eeab",
-        "references/source-and-quotes.md": "e653716743e03a8bcb80a7576fb781926cbbc1e9aec1d06467dc4c5c1ec24121",
-        "SKILL.md": "b9861e658dcd95ec98001bfc844dd8c8938cba7f052173b6f2d182f200fb0293"
+        "SKILL.md": "b9861e658dcd95ec98001bfc844dd8c8938cba7f052173b6f2d182f200fb0293",
+        "agents/openai.yaml": "1fed0e4d9c60ae0524618790f0720d19d819b1c47f47d85c6174e0e63d28577c",
+        "references/source-and-quotes.md": "e653716743e03a8bcb80a7576fb781926cbbc1e9aec1d06467dc4c5c1ec24121"
       }
     }
   ]
