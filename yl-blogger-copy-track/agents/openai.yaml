@@ -1,0 +1,4 @@
+interface:
+  display_name: "爆款文案定向博主跟踪"
+  short_description: "按指定博主名单扫描窗口内高互动作品，按人追加归档文案与截图"
+  default_prompt: "用 $yl-blogger-copy-track 按我配置的对标博主名单，扫描抖音和小红书窗口内的高互动作品，按人追加归档文案 Markdown 和作品页截图。"

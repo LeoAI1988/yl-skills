@@ -47,5 +47,10 @@
     "channels": {
       "config_file": ""
     }
+  },
+  "research": {
+    "blogger_copy_track": {
+      "config_file": ""
+    }
   }
 }
