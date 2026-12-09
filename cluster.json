@@ -1,7 +1,7 @@
 {
   "name": "yl-toolbox-cluster",
-  "version": "3.33.0",
-  "date": "2026-11-28",
+  "version": "3.34.1",
+  "date": "2026-12-09",
   "skills": [
     {
       "name": "yl-ai-dialogue-video",
@@ -77,7 +77,7 @@
     {
       "name": "yl-case-to-article",
       "description": "将真实项目、操作记录、口述视频与效果数据整理成完整案例文章。适用于项目复盘转公众号、无稿口播剪辑案例、工具使用教程和 GitHub 案例宣传，串联痛点、目的、实际过程、前后对照、证据、用法与使用场景。",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -87,8 +87,8 @@
         "agents/openai.yaml": "e1f725d4faac77f58787b25bb41b17fd55281506c1e4c5c6ea7796e63db43b88",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
         "references/voice.md": "2c00ebe7b9bc92e6b7c2a115d757973132a23264cd05943c7c9aeadc9836487d",
-        "SKILL.md": "59d0e74210992f8950b929084d915072bebc4a463141510aa8f85a89cc413a87",
-        "VERSION": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+        "SKILL.md": "ff9ba83f1daaa698b3f8ab76f601a378f78f69e9a9afe3a3d747030cfc3e13f0",
+        "VERSION": "f34306bb50e2d2ec59c788b9013c5ac682ef7f7f69345a3e957e38c0b6ba2fdd"
       }
     },
     {
@@ -183,7 +183,7 @@
     {
       "name": "yl-chekhov-deep-writing",
       "description": "基于可追溯的契诃夫俄文原著、已验证的高层写作机制和受约束的语言外壳，完成中文公众号文章、短视频连续口播、朋友圈、人物故事、观点稿与现实材料改写。用户要求克制而锋利的人性观察、让细节约束判断、保留反例与未尽后果，或明确要求使用契诃夫研究线时使用；不用于逐句仿写、复刻人物情节、冒充中文出版译本或无材料补写现实事实。",
-      "version": "3.4.1",
+      "version": "3.4.2",
       "category": "media",
       "role": "member",
       "license": "Apache-2.0 AND CC-BY-4.0 AND CC-BY-SA-4.0",
@@ -215,7 +215,7 @@
         "NOTICE.md": "39dcd504bb612d3dcaf6c90b329e51d825758122f7dbb7501a61f90d4a4a3f80",
         "README.md": "fd02a2c98efb58ba1ea8c4a311379035abca115c5b4dca67473bde4e8a4a88de",
         "references/anti-ai-extraction.md": "d0617e9f18f3c275e9e57cedd64c0fab0cf6c0823f38908b2599f3ecfd76ff76",
-        "references/anti-ai-rules.md": "ec87cd24f633c5a2201967e19de0b0201bdd9529973f300f71af51ad9a7a9043",
+        "references/anti-ai-rules.md": "84a27032d1bc5f91b80b4b579e0b679b88c5fa3c0810e65431cfe2f003c954bd",
         "references/anti-ai-source-inventory.json": "505493e377ba36523b91664176290e39bf97fd24ba20ff67496ce583648203f1",
         "references/corpus.md": "0ec3fa0d6cda86fc472fe1eb3625f791f14743df723a08c1a480426a0cf43a1f",
         "references/language-shell.md": "c302a8dfd878955a070285dce3d70be052d71424435194c47c7401dc8c123dea",
@@ -223,15 +223,15 @@
         "references/media.md": "ec5cd0986d26bd563bd5dc43c63280abb3f8a0ca7cbf871e0ff433294ef9a2ea",
         "references/source-snapshot.json": "c9815418045a3fe3c849e453fb53f27686fb02c48d8558f3b42c1f93add59cb2",
         "references/workflow.md": "971666bafd2289326bf113976c776021c7fc2647a7d49542d23c39ee29e448a5",
-        "references/writing-foundation.md": "f596268072b18fc573372bbbeba1a1356a7760fe81202afdcbfe8e3ed9dea637",
+        "references/writing-foundation.md": "4dc6172de306206745ac037a201f3a3a5dd48453899e6c5d8622063c41e1c37a",
         "scripts/check_writing.py": "26687ac96e5f31ec63ef72b7d0995beeed1667bb23993342a882f4e0fb283ecf",
         "scripts/corpus_utils.py": "3ff8e7137b20fe709afb16d907c265e08a02e389a389516b62510d68301c31cd",
         "scripts/load_runtime_profile.py": "2c388d3e6af0806d3b20ba9e221655639a98de1826ba05265fef91937469efe4",
         "scripts/search_corpus.py": "f57d1c6221d0b541bf74ccb1caf54ceab4995f3542e0a72bee26bc3224f44c37",
         "scripts/test_portable_install.py": "d63bdd99e96791d88f695716ce964c86cf186ae99773470d66c34f46460f1c49",
         "scripts/verify_install.py": "ce2c271fb5624663b860dc16343825f1f46c7a56ea96a8b9c1d018d8041f2299",
-        "SKILL.md": "4ca2a7997ba474f7f65a88b7565d28e5a3ba1b5634c94b2058b96dcab9fcc11f",
-        "VERSION": "efdfae9d0dc9b09f9524df6c401bf7143a882469c6243bfbcb0bbeaefe9aa3c1"
+        "SKILL.md": "22b3f169409b76ff19fd2ff5c9affe20ff019de3f1526bd316bf94ae08ad4318",
+        "VERSION": "ffa0bed691cedb40aa21dca4034b57152de890e91cd16fefbb1a4028e9684605"
       }
     },
     {
@@ -279,7 +279,7 @@
     {
       "name": "yl-data-driven-copy",
       "description": "依据本人视频号播放与成交记录、完整逐字稿和知识表达资产写新口播文案。支持无新素材的成交母稿续写，以及新灵感、新闻或外部文章融合。用户要求数据驱动写稿、爆款成交文案或明确调用本技能时使用。",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "media",
       "role": "member",
       "license": "MIT AND CC-BY-4.0",
@@ -291,17 +291,18 @@
         "LICENSES/CC-BY-4.0.txt": "d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744",
         "NOTICE.md": "266688922dc28306a5cbdd90e5a2e6bbc8603d523dc09bf99cc29ed1806ee6c9",
         "references/data.md": "bade20683a4e9cce5d74a61b74ecc9d1373b0e466f656e94bcfd5b868a779436",
-        "references/method.md": "f32eb8f5084aa27b567b541c9edd9f3e9cac6a28179c4ffeae6b2131b1f75e11",
+        "references/method.md": "45bac312c7ded3262e6b94907970ca9fe8663e86ca9965700a7a628a35fedd02",
         "references/voice.md": "a887e29bc178831e7a55986059381489a2e2f02586e38dbd3a2ef185ec8b2571",
         "scripts/evidence.py": "494d4dbc75e64913b572fe5b9084805bf30568dc9e8e9de3758c3a3bb3576d8d",
-        "SKILL.md": "7e1565a9595edfe04f5f5217d92e00c31c450aa837d0ffa7692fc7255e5d983e",
-        "tests/test_evidence.py": "963b26734f4714dce7c66258b191656286d63806b413047afbd4fbf8f55aca17"
+        "SKILL.md": "bf68d1c5e7fdf811b482751390259b89b472d8ea017c0b0c755c241a9f215fc4",
+        "tests/test_evidence.py": "963b26734f4714dce7c66258b191656286d63806b413047afbd4fbf8f55aca17",
+        "VERSION": "f34306bb50e2d2ec59c788b9013c5ac682ef7f7f69345a3e957e38c0b6ba2fdd"
       }
     },
     {
       "name": "yl-douyin-publisher",
       "description": "核对本地成片与抖音已发作品的实际画面，排除重复，按时刻表定时发布，并使用已有封面、来源标题、相关标签和合集。支持本地多文件夹发布工作台、均分排期及中断后的核验。用于抖音发布和排期，不用于视频号发布或剪辑。",
-      "version": "1.4.3",
+      "version": "1.4.4",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -310,15 +311,36 @@
         "agents/openai.yaml": "d3284aeabd3c818016f74727e957eacf81b4b93387427f8a69e0d29d50ceaaa1",
         "LICENSE": "0a9dabde6fca3a8d9010c587bc53c09cc147aa081848fbbdab9f119be3f778f8",
         "references/browser-checks.md": "fe76ec9f0259f038ad63165101dd176fd1dc7e7f95dd87e1cd5b4b7057f9abc0",
-        "references/workbench.md": "9375b9420f585576bc0406b38023901b6c0bab4dffe1fcb6b94f8d4bdb6bc535",
+        "references/workbench.md": "0391ea2b0131a8ae121b3815a91eab21a4449cfbabb66e96b691483528967b24",
         "scripts/workbench/engine.py": "985cedf7583cb6b322e19d428af8c0a631722543df0792dad6cb972e4c50b10e",
-        "scripts/workbench/runner.py": "2ce39d84d474488031dd321be2b848c200ca818c7ad7a90c6546a0166fe727ce",
+        "scripts/workbench/runner.py": "8cc3b87036512985a90c250db0cc08d28eaea12b634edcc3683109d39df8689f",
         "scripts/workbench/server.py": "f1a1fda854cae8decb26af7c23d581841d5377d851efb676d6ca78cf72a363db",
-        "scripts/workbench/test_workbench.py": "f7a033b666a3d011fa01afb0fcb217d92bee7c79eb027ed8df92cd3ebd9533ba",
+        "scripts/workbench/test_workbench.py": "627f00107e8eee0f3fd1576110de50841087724a1ae842bf707e23a0cb8e70fd",
         "scripts/workbench/web/app.js": "a072915c801818106697f32150c9e089ef2fd09674336e53f7f71bf83e4d0dcd",
         "scripts/workbench/web/index.html": "fa61c1e549cfed8005d57fdefb304dbbb6686750d4b010d22f2564c831be7eec",
         "scripts/workbench/web/style.css": "f1f88158090890fca50af57f66abf60d757432a4ac2fc3dab7fb062c27635bd2",
         "SKILL.md": "20c57af3932a7fb9a7dd827f69402798aa39d296ee08adfb0373687bf5377c86"
+      }
+    },
+    {
+      "name": "yl-feishu-download",
+      "description": "从飞书知识库、文档和妙记批量下载视频、PDF、附件，并把在线文档重建为本地 Markdown（保留标题层级、表格、代码块和图片）。适用于整页资料归档、离线备份，以及页面提示“下载按钮禁用但可预览”的受限资料。",
+      "version": "1.0.0",
+      "category": "office",
+      "role": "member",
+      "license": "MIT",
+      "subcategory": "file-management",
+      "files": {
+        "agents/openai.yaml": "2d4112251ae8f2ee30574d51e821cd35c0d0246d8b92010849be730d979691c6",
+        "examples/jobs.example.json": "0d967d8d8416cdccb81ccf43b033f05a43c05f1232b94a9e3c3c147fdc00377c",
+        "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
+        "references/feishu-api.md": "8748635c3c96b4fe7755c0079844243a6e3ae591477189fcb5411ad4b82501df",
+        "scripts/feishu_cdp.py": "398119a6ac34b2eb28f49e1b73da41952e63fda630ea63917bcba2b9e2e7d68a",
+        "scripts/feishu_discover.py": "4159cf9c64aeccb9e51afcb60761be6e0bc3f00f368d15d4d901e2b72fd2e112",
+        "scripts/feishu_doc.py": "ef49369d0408d82018d4c8480f462d9b895b21d8af337a1e63590312cd8a6366",
+        "scripts/feishu_download.py": "b5692debea346bdf9d533fc989b8151e2fc3f020b880e0a8d8990b28b6f69913",
+        "SKILL.md": "1a5dcdcb7d4cc50ade4eedbd446160f674633e175ba8604d67a0d8570a1dd5f8",
+        "tests/test_download.py": "38f2c8ab3539e8e38e9f53d85e0576efe99398dd3faffc88f4aedf9fc8c191fa"
       }
     },
     {
@@ -528,6 +550,23 @@
       }
     },
     {
+      "name": "yl-material-to-copy",
+      "description": "从完整素材与作者定调写一条或多条口播、公众号文案。支持外部新观点与本人表达融合、原话直投、拆题与反馈修订；素材选择和成文交给同一执笔者。",
+      "version": "1.1.0",
+      "category": "media",
+      "role": "member",
+      "license": "MIT",
+      "subcategory": "writing",
+      "writing_foundation": "independent",
+      "files": {
+        "agents/openai.yaml": "b12594dc259a38bf29e26144cc2d32e74c342617d90d3e5a16f44bb1e1965a1f",
+        "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
+        "references/voice.md": "5308252d2802738f9d5ec92bd6f08edae49c86e262b77d531863004fa6af28ba",
+        "SKILL.md": "528b726886baf775c6c306dc9e983af478e81cb40750b214c86d3590a5aab6b1",
+        "VERSION": "6ca2e3356014241331fb2b399428fca23c558e3f3d428edcf4f56eb0fe907069"
+      }
+    },
+    {
       "name": "yl-media",
       "description": "YL 自媒体统一入口。写作、朋友圈图文、定稿文章转旁白图解视频、数字分身剧情短视频、视频剪辑、封面、工作场景系列海报、成片归档、平台发布、视频号与公众号采集复盘先由这里分流，并把本人文稿及复盘结果交回知识库。",
       "version": "3.9.1",
@@ -604,7 +643,7 @@
     {
       "name": "yl-presenter-board-style",
       "description": "从参考录屏学习横屏人物图解风格，给真人口播制作右侧圆角人物窗、左侧动态图解、大人像转场和双语字幕。支持按个人预设名称复用，同 YL 口播精剪共用时间轴。",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -612,9 +651,10 @@
       "files": {
         "agents/openai.yaml": "66483e84a1465d30e73ddd15219c171ac080dc2d84608430ff33d87965143966",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
-        "references/preset.md": "11040d568fd5ca22c6d16952fab85289cd82d01465331317f9934a1ac38b0b68",
-        "scripts/layout.py": "680d5613d2f2b42434bb9e09ce5df496074e4e255900419c41f31bdb05876005",
-        "SKILL.md": "cd0dee06dbd34f57abd0749b26df07ab01798756426e89185a06e6bb67e3be40"
+        "references/preset.md": "045c7d2d9faabe07d967871e84de9744d6e55c560969f5569c08d0dd3d77a3fe",
+        "scripts/layout.py": "0e5454fb8c3a620690ec15b0b6f94609b616e57acd4e832d562aea717c1b7d58",
+        "scripts/texture.py": "84895ac4bd761e2658383549145090d449d49530b5a96ebc49da8dc10e6d5f20",
+        "SKILL.md": "a03022ded4fe4a187c4a91f6e742da210802aea532f7a8f9c7578b820e56762c"
       }
     },
     {
@@ -635,7 +675,7 @@
     {
       "name": "yl-remotion-talking-head-editor",
       "description": "真人口播基础剪辑，支持横竖屏和任意时长。负责逐字稿、字词气口、原声、一次变速、执行剪辑时间轴与审片。可单用或接入长稿重构、课程、访谈、多条切片、字幕标题版式及重点图解。",
-      "version": "3.11.1",
+      "version": "3.11.2",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -674,7 +714,7 @@
         "scripts/validate-visual-contract.py": "ad7854b718575fcd96127991edfeae56a8955b8979a1a2f3962be96b76bec273",
         "scripts/verify_revision_contract.py": "e7a824cdbc14edb65768ec1d606ae1772ca9f23380b352ae74d18da2b7df1e67",
         "scripts/word-audit.py": "d40f96d3ab920affe3d8a79228a772f7ba4dc70250a1c7675aa9409e8c0836fc",
-        "SKILL.md": "bffc3df73204d024120c0f0362775ba3393591fbde76bc23597fda5df448717b",
+        "SKILL.md": "85ad51b2bfcf886b40c8a052880fd1052381f7050e03962a1522dfebdd8814fb",
         "tests/test_report_paths.py": "81a7461ff5275269f9e1295e4a3dc58d9c4bfc6bb52f5a002605e74e2f6f0354"
       }
     },
@@ -720,41 +760,41 @@
     {
       "name": "yl-short-video-covers",
       "description": "从截图、文案、照片、视频或原帧制作1080×1440短视频封面。可选黑底黄白字科技大字、实景大字和半透明原帧。实景大字保留原片光线与人物，按参考图用通栏或侧排黄白斜体大字配内容卡。",
-      "version": "3.3.1",
+      "version": "3.3.2",
       "category": "media",
       "role": "member",
       "license": "MIT",
       "subcategory": "video",
       "files": {
-        "agents/openai.yaml": "821d0e3ed9cb5b340dfb54d6863924ecbc4a899f3930ccb2bde50055a11413f6",
+        "agents/openai.yaml": "d9a2dab9a96d45ec2886c487f16f707c0233ea6d7acd8aeae41a66fada1c7d3e",
         "assets/background-black-yellow-tech-v2.png": "ee53e201a98d2fa9ad66f118f80c8ae1999f6781728c54bb220bd1dd311cb1c2",
         "assets/fixed-portrait-layout-reference.svg": "f8620edf5afab3e7ceaa8c8e6918285088220b4ef2b47cb4ee93dda20295dc9b",
         "AUDIT.md": "d03be604ac7583f4491adf3dfe942f2d4d862c4a0fdd634f00b56eb8db150cad",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
         "references/asset-prompts.md": "3f6e4604ebccd3948ef210c215079e157894bb9a3e0945b2809baec8228ee476",
-        "references/bold-mode.md": "646a58aad32af1f29e7e28a97a8821e175f49428c59dd5d0e445e5acd2d97a86",
+        "references/bold-mode.md": "665326bbb0a43c0f2641089f825a79a2087f3d941e2687f8b0a6161f196bc26a",
         "references/fixed-portrait-layout.md": "cdb8c797a4bcbd653e897da0a94d38546853fa4bed9c28feadbdd205df7cf1b3",
         "references/outlined-mode.md": "7cbfb5b41d3180fb8ab7a14cc71b4983ce7aacb9c938a6a59eb389581a1ad36f",
         "references/provenance.md": "42bf341e2ab877022f9331c51e678afb7b83b76ece16bbf1d27d7575adc2643f",
         "references/scene-bold-mode.md": "1904bfca7d95474b034600f12a81514ce8d28b8cfe7de4b404b24250c3804cf7",
         "references/source-snapshot.json": "5d259527935929e5b8cb5d1fe64062984e41fc4069c23b54ff3a7235f52f3d25",
-        "references/style-spec.md": "3d5359f474f94ddf2bec9581b8d3583e241f84d73cd76e6b38263387eb17f95e",
+        "references/style-spec.md": "e48d1712c3ba6f6d010b71a08dcda74ccf6249ee635ab9b8329b493812bca954",
         "references/translucent-mode.md": "bbb461b79991c4af44b34dbb38ee5d6bd40073706916f6e60c9300a583d966b5",
         "scripts/check_portrait_overlap.py": "8150c28c449e69b64301ead55ad3562d3c2c58786bfead01257cef40c0894cda",
         "scripts/fixed_portrait.py": "9f1ac6f27a2c3daf898105bfe8552558d40d70911c47b6a050af8fe55523ea31",
         "scripts/font_utils.py": "55266867f03f5ee70801500c48b35d7f9097975497ece4824f793acdd3d64c2a",
         "scripts/prepare_title_crop.py": "6d08b273d021cc2a62ce2a2b5cd645230cb4af1a06b6ff2f706d0e96d2954b2c",
         "scripts/prepare_video_input.py": "bdd2d538d0eda82ff406ec0c2e9708ca9547feb1c1e69c423eaed7f5bfe76634",
-        "scripts/render_bold_cover.py": "fd705e3a364aa4e4eb6a254d1aaade845b75be33ebf23ff774b187e0d345a468",
+        "scripts/render_bold_cover.py": "15dd3b3bc1f5d66132d62235c53e50fb6586046580d4874a8228669ce2663759",
         "scripts/render_scene_cover.py": "6aa9c2d74c2e2a8623c7fc748951834ba675c0f5d3f07f730234e135ec8d8c4c",
         "scripts/render_translucent_cover.py": "669dc85eeb13cce223e36f7fb9685353e057b8b33f67ec8063ec03b17c616aca",
         "scripts/tech_background.py": "908d3818dbd7eb19ae62d52989cded606a4501e7d4fd347fe2b495004d30a73b",
-        "scripts/test_bold_style.py": "c6a96bb7ee0d3d83b396029878dcbe00bb1705c895abd521ae00d40d398889f6",
+        "scripts/test_bold_style.py": "73cf5e2907e02f78db4ecfd4cc0b6c03c6298bd64dd22083b90f944ab05bc67d",
         "scripts/test_fixed_portrait.py": "0692c3c7d33c06c0b491654d30d32d7471cfbce6f86c9398d9ec417378484f7d",
         "scripts/test_scene_cover.py": "4d6090c924c935bae985d165feb9f90fc287e6b4d162887c27147fb5e5364d61",
-        "scripts/validate_bold_cover.py": "14cf707db32a7ba1067df18455d1e206866116e236055e484b7996233d7c7518",
+        "scripts/validate_bold_cover.py": "9cd70becdcf696e48a997b48f8933fc962fb058664b1dbe7d734cd79085d191d",
         "scripts/validate_translucent_cover.py": "7ea25801ba8e9189b3e3cae640ad8aa947e0a2f98831f6df57e1bfeacc9f68e6",
-        "SKILL.md": "818cfdef4378ea758c501e927f643fc93e7cf7900bf4886435a6d46056a6ebd9"
+        "SKILL.md": "a25f4b818665d7192446ec07d4a0637cf41f6826d8b2358cb3e6ab0cfcb2c7a5"
       }
     },
     {
@@ -791,17 +831,18 @@
     {
       "name": "yl-toolbox",
       "description": "yl 个人精选工具箱入口。用户要求使用 yl 集群、选择 yl 工具，或希望用工具箱完成任务时，按目录选择已安装的相关 Skill 并执行。具体功能可直接调用对应 yl Skill。",
-      "version": "3.12.1",
+      "version": "3.12.2",
       "category": "entry",
       "role": "router",
       "license": "MIT",
       "files": {
         "agents/openai.yaml": "cfbf826e4ebaa27cffb2a1dbf41c9105373cd4fd276108f195e86914b41aceb6",
         "LICENSE": "d26ac124b1bf6babe6e8093d5ea277aa264a10887787516a9c657635f74810b7",
-        "references/catalog.json": "f739a041d025dcc24b82433ff19f693d6eb756b98067b78ef5eb4a730907dd23",
+        "references/catalog.json": "1faac3507cdb817be59fbcff5b6e5362ec6bfcb368160493271aef794baa6520",
         "references/profile.example.json": "82f550b9808fcc1d542de37ccc7844b0bd8945f105c1df5f9c1141010378c2cb",
-        "references/profile.md": "d217d0772a1c6e75815618c9c2c484a839b18199ef50c807e0e0b7686eb676df",
-        "SKILL.md": "2869b272f1144956f5d5cd94a066a2343b0d43d9f79313132a3eb52e7eb41415"
+        "references/profile.md": "b9e7c93f83805af128eb04ce9221640b85bf0a10a6527c960ec0302826b9dd1c",
+        "SKILL.md": "2869b272f1144956f5d5cd94a066a2343b0d43d9f79313132a3eb52e7eb41415",
+        "VERSION": "1a4067e27885441ad3c22cd8ea17c49172f4d78b0db2e1afc50c475261df3aaa"
       }
     },
     {
@@ -895,7 +936,7 @@
     {
       "name": "yl-wechat-moments",
       "description": "把本人公众号文章、口述稿或已有文稿压缩成保留原话与完整论述的朋友圈文案，并按需求制作配图、沿认可版本局部改图。适用于朋友圈短文和图文整套；不代发朋友圈，不把原文改成金句摘要。",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -906,12 +947,13 @@
         "LICENSES/HUMAN-WRITING-MIT.txt": "32ca81a9ae10dda7d18963c9eae733477073906b15ee498d02033c8966dbdcaa",
         "LICENSES/WRITING-FOUNDATION-NOTICE.md": "ff4a1c4e8a99165e09f6d041f1a93db3d5f166673854ce88304bbd7ae4c6d4bd",
         "references/anti-ai-extraction.md": "d0617e9f18f3c275e9e57cedd64c0fab0cf6c0823f38908b2599f3ecfd76ff76",
-        "references/anti-ai-rules.md": "ec87cd24f633c5a2201967e19de0b0201bdd9529973f300f71af51ad9a7a9043",
+        "references/anti-ai-rules.md": "84a27032d1bc5f91b80b4b579e0b679b88c5fa3c0810e65431cfe2f003c954bd",
         "references/anti-ai-source-inventory.json": "505493e377ba36523b91664176290e39bf97fd24ba20ff67496ce583648203f1",
         "references/image-workflow.md": "9e54e86913ca43d0c3a03012b5b831bd834b999597792feab4b82bb13d681dd3",
-        "references/writing-foundation.md": "f596268072b18fc573372bbbeba1a1356a7760fe81202afdcbfe8e3ed9dea637",
+        "references/writing-foundation.md": "4dc6172de306206745ac037a201f3a3a5dd48453899e6c5d8622063c41e1c37a",
         "scripts/check_writing.py": "26687ac96e5f31ec63ef72b7d0995beeed1667bb23993342a882f4e0fb283ecf",
-        "SKILL.md": "55de94d89c507e5714d5b2c19a7fe8950468dc7bc84731162731908c346a2a9c"
+        "SKILL.md": "31cef77f794a3d2e46d666d24773cb6adcd468243fda556759f1d57ebcb0c299",
+        "VERSION": "8456accd9a842531ca2aa6832c731ed07597335b35bbdb470044c5365e8fdc82"
       }
     },
     {
@@ -932,7 +974,7 @@
     {
       "name": "yl-write-impact-wechat",
       "description": "Use when drafting, revising, or packaging Chinese WeChat Official Account opinion, trend, or marketing articles from recordings, transcripts, notes, or the author's prior writing, especially when the user asks to preserve original phrases, remove generic AI prose, strengthen rapid-fire rhythm, create a high-impact opening, or use a 暴击风格.",
-      "version": "3.5.0",
+      "version": "3.5.2",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -944,81 +986,87 @@
         "LICENSES/HUMAN-WRITING-MIT.txt": "32ca81a9ae10dda7d18963c9eae733477073906b15ee498d02033c8966dbdcaa",
         "LICENSES/WRITING-FOUNDATION-NOTICE.md": "ff4a1c4e8a99165e09f6d041f1a93db3d5f166673854ce88304bbd7ae4c6d4bd",
         "references/anti-ai-extraction.md": "d0617e9f18f3c275e9e57cedd64c0fab0cf6c0823f38908b2599f3ecfd76ff76",
-        "references/anti-ai-rules.md": "ec87cd24f633c5a2201967e19de0b0201bdd9529973f300f71af51ad9a7a9043",
+        "references/anti-ai-rules.md": "84a27032d1bc5f91b80b4b579e0b679b88c5fa3c0810e65431cfe2f003c954bd",
         "references/anti-ai-source-inventory.json": "505493e377ba36523b91664176290e39bf97fd24ba20ff67496ce583648203f1",
         "references/official-account-draft.md": "623ffe1bcc4b81838eb1381301c162b6f153aa313015e57b30496754f770f47e",
         "references/source-snapshot.json": "52a6c07f0ca4a16724ce73630a63534ac4014b3a737106a92ad7a923dfa3277c",
-        "references/sourcing-and-claims.md": "36d6f0e62fe3d678a94a140521f540a2de7dadbd289c084732ed7667bc7ef110",
-        "references/staged-delivery.md": "9a1ed704ebc11f394da9ed1abad347ec9eb13fea34212e1be134bea9e9c85c2c",
-        "references/style-contract.md": "21e73b0be4590d0a2cfed0edb9356fe3ff16974fa0ec7a4e2f05339ccc9cdd82",
-        "references/writing-foundation.md": "f596268072b18fc573372bbbeba1a1356a7760fe81202afdcbfe8e3ed9dea637",
+        "references/sourcing-and-claims.md": "0b11276c2bfbbe9c8d2d11a084bf9a60432b77bf4c001e162c6887cbda194521",
+        "references/staged-delivery.md": "ce0e5fbc06f40b3c173f8a42025d2385bd0c5b37cd5fc2757a1c9a54f42d8c01",
+        "references/style-contract.md": "f440a111bbbaf2d69cb60d43f9d8ad68059e287279cd3f97236cafd77ffd2119",
+        "references/writing-foundation.md": "4dc6172de306206745ac037a201f3a3a5dd48453899e6c5d8622063c41e1c37a",
         "scripts/build-wechat-html.mjs": "57324f6b9a607d09d2772ac0270d70fcaf03f313f8f344ff903317da4e8632d7",
         "scripts/check_writing.py": "26687ac96e5f31ec63ef72b7d0995beeed1667bb23993342a882f4e0fb283ecf",
-        "scripts/validate-wechat-article.mjs": "8171a1d9aafd6d179f165d5b75c5010ca9de1b195c7a0a101f1b58fe0cfa9f11",
-        "scripts/wechat_draft.py": "cc3afea1911479f1b114f3076bddcbe72c86d5adc913b5fc093d94c376dd49fa",
-        "SKILL.md": "387103df6e271768df1742f94028ac158aea324b4efba1dfe26d6930b15023cf",
+        "scripts/validate-wechat-article.mjs": "4cd1858a0906d78855b9522448361728547f61d16372d97f25e6107d82edf66d",
+        "scripts/wechat_draft.py": "bb88ec69bf42b4d7d8326c33c628710e681f82ab2952020a07997cfc0dab9722",
+        "SKILL.md": "4b9b00f4ff3fdedfecc05e1f9eac28a1104571d60507c6566bfda5fcb0482a60",
         "SOURCE.md": "a20d73aa93b8fdf4d6e40b14d2642d1342abddbf757784e6648eb201a8fcec87",
         "tests/build-wechat-html.test.mjs": "37144dc903899bf89e9ca1a2d8ac1eb36bdd5cf5c1bed30bbaa7d378376bc95f",
         "tests/test_wechat_draft.py": "cd79a44144b8c2abfbcde69933e0dfcc1748aa4d565000ea453a3ac459f66c11",
-        "tests/validate-wechat-article.test.mjs": "17780898c601a94841ccfab3c3b9eb5a9a10fb743d7d72cd9166c2eaf65d5737",
-        "VERSION": "6f878e7ace09acc8bd149b653ab56023ca49d46d90c3a0844756d3914780c5f3"
+        "tests/validate-wechat-article.test.mjs": "83f538e4d2b06b82794e36b57ad05d91c116e802b507a49fd4bb4107c9afe800",
+        "VERSION": "47e9482d468f5c3617658359a8265adb49bf2aecc708ff0a0351f686765ed869"
       }
     },
     {
       "name": "yl-write-voice-led-wechat",
-      "description": "将本人完整口述或视频脚本整理成公众号文章，保留原话、力度和思想推进，按需用本人材料补缺。支持从最新手改定稿连续完成封面、配图、排版和已授权的公众号草稿箱保存与核验。写作可选契诃夫、暴击观点或自带编辑模式。",
-      "version": "3.5.0",
+      "description": "将本人完整口述或视频脚本整理成公众号文章，保留原话、力度、完整思想推进与真实例子；定稿后按授权交接既有封面、排版及公众号草稿流程。",
+      "version": "3.5.1",
       "category": "media",
       "role": "member",
       "license": "MIT",
       "subcategory": "writing",
       "files": {
-        "agents/openai.yaml": "400f376eeeed1972d3532b0cb400f6b89aec551f002a7da5a31e25a92901581a",
+        "agents/openai.yaml": "0c20bf25a718bdc9bee2f83d469bd6fe1f9e8578a54acd19e66680b93b5ed81c",
         "AUDIT.md": "27adc6c3a06f30d94afd6b28f3827bbf558db34f6c5f1ff1d0171803a1be2ab0",
         "LICENSE": "140e0f693db0a63ff98f48039e3a88ce8e12df94e81e1351dd9d2bd3d0490d4a",
         "LICENSES/HUMAN-WRITING-MIT.txt": "32ca81a9ae10dda7d18963c9eae733477073906b15ee498d02033c8966dbdcaa",
         "LICENSES/WRITING-FOUNDATION-NOTICE.md": "ff4a1c4e8a99165e09f6d041f1a93db3d5f166673854ce88304bbd7ae4c6d4bd",
         "references/anti-ai-extraction.md": "d0617e9f18f3c275e9e57cedd64c0fab0cf6c0823f38908b2599f3ecfd76ff76",
-        "references/anti-ai-rules.md": "ec87cd24f633c5a2201967e19de0b0201bdd9529973f300f71af51ad9a7a9043",
+        "references/anti-ai-rules.md": "84a27032d1bc5f91b80b4b579e0b679b88c5fa3c0810e65431cfe2f003c954bd",
         "references/anti-ai-source-inventory.json": "505493e377ba36523b91664176290e39bf97fd24ba20ff67496ce583648203f1",
-        "references/edit-card.md": "6557ff6ead884958bb1f8371e5e666cc748779f6745b0e0720ef0fd44ccb1a11",
+        "references/edit-card.md": "385d77c4d529e55bffaa79192cebf96f8989a0f3813432ebaac25b54f9c6365c",
         "references/editorial-provenance.json": "22e9a1c533a354f8e0f0360b10ae579059a952f9f23731aed90d99aa1d9b2c26",
-        "references/knowledge-and-source-contract.md": "a82aff6d632787e1be085beb0754c5ea36a73b000cd86cdbbdc14ed2963e0467",
-        "references/source-editing.md": "e34b5471aeea049a156e41fb83a9ee4a3a4b0a0c44fd9c094550b36dedb1b1aa",
+        "references/knowledge-and-source-contract.md": "4f4ed4cf6f7af83243b820baf1d4f359f71ec0935156f36a2f95838c9c1e32e1",
+        "references/source-editing.md": "fc6d179569ae3d0e561964cb66c2cf87b683f3de78db36e6160fe41438c40092",
         "references/source-snapshot.json": "8b0bcc63cc387fc18fb68378dcdcdbbbd379bb698c8af62881ac9c9733325fb9",
-        "references/style-adapters.md": "b29cd9381ca3cede3520415a049367447c1c75bc26f4de94b72947456891ac95",
+        "references/style-adapters.md": "cc448fe60986ef3c1f9a6726df37a77b3301856f709c77afd9f0f5f1a977dd4b",
         "references/style-dependencies.json": "2250b65f496553e322540afebaa386e5cd9e1af00f85e3c3cf9c698b5e5dd452",
-        "references/writing-foundation.md": "f596268072b18fc573372bbbeba1a1356a7760fe81202afdcbfe8e3ed9dea637",
+        "references/writing-foundation.md": "4dc6172de306206745ac037a201f3a3a5dd48453899e6c5d8622063c41e1c37a",
         "scripts/check_article.py": "74201742f90f261ae1a3982e02ee69e28577b18d08e52cf7618b62c7e4608275",
         "scripts/check_writing.py": "26687ac96e5f31ec63ef72b7d0995beeed1667bb23993342a882f4e0fb283ecf",
-        "SKILL.md": "5bc6a7b00f547be580880baffe71cf97c41334b2f3305ff9431bc59da9bd3d9f",
+        "SKILL.md": "dcc82a554970c803cf29f768f9fc07892760b16c589b185378e958cbb2648cf5",
         "SOURCE.md": "01042e0f971131c7fa0fb586cc9f2dc3fc3e38bcc2cf6eab47b76c60cb32edfd",
         "tests/test_check_article.py": "9919e151cd66669b93b276824b315299e2a60a6a74dc6aaa4fef433f00c826d4",
-        "VERSION": "6f878e7ace09acc8bd149b653ab56023ca49d46d90c3a0844756d3914780c5f3"
+        "VERSION": "6d17f0325272419cdca729118d3b8d6899a6d78458fb9877544350b07c2953c7"
       }
     },
     {
       "name": "yl-writing",
-      "description": "yl 自媒体板块的写作子入口，由 yl-media 分流进入。处理真实案例与项目过程成文、口述稿转公众号、朋友圈文案与配图、写文章、改稿或已指定文风，保留原稿并执行公共写作约束。",
-      "version": "3.6.0",
+      "description": "YL 写作统一入口。按素材、作者定调与个人原文协作成文，支持外部新观点融合、口播、公众号、成交母稿延续、案例和朋友圈；执笔模型自主检索并保留原稿，审校意见在正文外。",
+      "version": "3.7.1",
       "category": "media",
       "role": "router",
       "license": "MIT",
       "subcategory": "writing",
       "files": {
-        "agents/openai.yaml": "a316d7b13109b438424fcff3e3454f25f7bd65fe6f2eb8d2ddcb1807d0e92c46",
+        "agents/openai.yaml": "ad796549e4b2c360f2c7b84c1ac38243c350879747f03fe7fe6e50e2953af882",
         "AUDIT.md": "727652e9dc8966010a37fc6db63b7b5ae09fc8d012c49ba352ad6940eb2fe5bb",
         "LICENSE": "140e0f693db0a63ff98f48039e3a88ce8e12df94e81e1351dd9d2bd3d0490d4a",
         "LICENSES/HUMAN-WRITING-MIT.txt": "32ca81a9ae10dda7d18963c9eae733477073906b15ee498d02033c8966dbdcaa",
         "LICENSES/WRITING-FOUNDATION-NOTICE.md": "ff4a1c4e8a99165e09f6d041f1a93db3d5f166673854ce88304bbd7ae4c6d4bd",
         "references/anti-ai-extraction.md": "d0617e9f18f3c275e9e57cedd64c0fab0cf6c0823f38908b2599f3ecfd76ff76",
-        "references/anti-ai-rules.md": "ec87cd24f633c5a2201967e19de0b0201bdd9529973f300f71af51ad9a7a9043",
+        "references/anti-ai-rules.md": "84a27032d1bc5f91b80b4b579e0b679b88c5fa3c0810e65431cfe2f003c954bd",
         "references/anti-ai-source-inventory.json": "505493e377ba36523b91664176290e39bf97fd24ba20ff67496ce583648203f1",
+        "references/collaboration.example.json": "e89583ec6b759cb1521a70beb61f4ac14e8fa86a0d8685020298ceea0819407b",
+        "references/collaboration.md": "59a6eee4eeb5d35c749c2f9173894fc3c05e662cce1d843eb2e1183e75eace9d",
         "references/source-snapshot.json": "2bc569573f0aae01fc25842005f8dc2110865195fde28266cfb03d6fc0d103e3",
-        "references/writing-foundation.md": "f596268072b18fc573372bbbeba1a1356a7760fe81202afdcbfe8e3ed9dea637",
+        "references/writing-foundation.md": "4dc6172de306206745ac037a201f3a3a5dd48453899e6c5d8622063c41e1c37a",
         "scripts/check_writing.py": "26687ac96e5f31ec63ef72b7d0995beeed1667bb23993342a882f4e0fb283ecf",
-        "SKILL.md": "cb18f53699bf695a76caf13dc7e739d99eb59ea2b6ac316860b51bfad0d179af",
-        "VERSION": "0440f5eb5f159ba0883d6b6aac944acfff13ea518badc27f79830cc8ef31cb05"
+        "scripts/collaborative_writer.py": "cfab3fd3442853c5512378e2e97ca7ebd07308b3940faff416a306f7aea07fec",
+        "scripts/test_collaborative_writer.py": "d909e4bf6b9267b90bf3b76eb460ff6a11a37cecc7d2bf2484b153f05bc06816",
+        "scripts/test_writing_assets.py": "10321580acb865ed7dd3b62d871de2ff20e0e5012fc4ed99069529d7125539bc",
+        "scripts/writing_assets.py": "14515587d1ebc1e4a639db73810d8c7c6eeb58d65fe91290eb265aed95d8a64c",
+        "SKILL.md": "e997194d8ee3166ab9e87da57b2110bbda10c431375f15a9fc4699c6c1a6b54c",
+        "VERSION": "06364888027b13e66bedd21a1b3bd14cf1f10139e6c16a47fba9d2ef9bcab0b8"
       }
     },
     {

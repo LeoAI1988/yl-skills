@@ -12,16 +12,22 @@ MODELS={'gpt-6-astra':'GPT-Astra','gpt-6.1-sol':'GPT-6.1 Sol'}
 DEFAULT_MODEL='gpt-6-astra'
 EFFORTS={'medium':'中','high':'高','xhigh':'极高'}
 
-def execution(model=None,reasoning_effort=None):
+def execution(model=None,reasoning_effort=None,*,models=None):
+    models=MODELS if models is None else models
     model=model or DEFAULT_MODEL
     reasoning_effort=reasoning_effort or 'high'
-    if model not in MODELS:raise ValueError('请选择 GPT-Astra 或 GPT-6.1 Sol')
+    if model not in models:raise ValueError('请选择工作台支持的执行模型')
     if reasoning_effort not in EFFORTS:raise ValueError('推理强度请选择中、高或极高')
     return dict(driver='Codex',model=model,reasoning_effort=reasoning_effort)
 
 class Runner:
     def __init__(self,store):
         self.s=store;self.process=None;self.active=None;self.cancel=False
+        settings=store.config.get('executor',{})
+        self.models={**MODELS, **settings.get('models',{})}
+        self.default_executor=execution(
+            settings.get('default_model'),settings.get('reasoning_effort'),models=self.models
+        )
         jobs=self.s.get('jobs',[]);assets=self.s.get('assets',[])
         for j in jobs:
             if j['state'] in ['running','stopping']:
@@ -31,10 +37,14 @@ class Runner:
         self.s.set('jobs',jobs);self.s.set('assets',assets)
     def health(self):
         path=self.s.config.get('codex') or shutil.which('codex')
-        return dict(available=bool(path and Path(path).is_file()),message='使用本机Codex和Chrome，执行时核对账号与浏览器连接',running=self.active,default=execution(),models=[{'id':k,'name':v} for k,v in MODELS.items()],reasoning_efforts=[{'id':k,'name':v} for k,v in EFFORTS.items()])
+        return dict(available=bool(path and Path(path).is_file()),message='使用本机Codex和Chrome，执行时核对账号与浏览器连接',running=self.active,default=self.default_executor,models=[{'id':k,'name':v} for k,v in self.models.items()],reasoning_efforts=[{'id':k,'name':v} for k,v in EFFORTS.items()])
     def start(self,slots,model=None,reasoning_effort=None):
         with self.s.lock:
-            executor=execution(model,reasoning_effort)
+            executor=execution(
+                model or self.default_executor['model'],
+                reasoning_effort or self.default_executor['reasoning_effort'],
+                models=self.models,
+            )
             if self.active or any(j['state'] in ['running','stopping'] for j in self.s.get('jobs',[])):raise ValueError('已有任务运行，或上次任务需先核验结果')
             if not self.health()['available']:raise ValueError('未找到本机Codex，请先安装并登录')
             assets={a['id']:a for a in self.s.get('assets')};rows=[x for x in self.s.get('plan') if x['slot'] in slots]
@@ -73,7 +83,8 @@ class Runner:
 任务结束将同样结构写到 {folder/'result.json'}。无浏览器工具或无法完成时写具体失败原因，不编造成功。最终中文简要总结。'''
     def command(self,job,folder):
         exe=self.s.config.get('codex') or shutil.which('codex')
-        saved=job.get('executor',{});executor=execution(saved.get('model'),saved.get('reasoning_effort'))
+        saved=job.get('executor',{})
+        executor=execution(saved.get('model'),saved.get('reasoning_effort'),models=self.models)
         return [exe,'exec','--model',executor['model'],'-c',f'model_reasoning_effort="{executor["reasoning_effort"]}"','--json','--skip-git-repo-check','-C',str(folder),'--output-last-message',str(folder/'summary.txt'),'-']
 
     def run(self,job,folder,mode='publish'):

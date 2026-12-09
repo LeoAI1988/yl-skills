@@ -1,6 +1,6 @@
 # YL 工具箱
 
-本地版本 **3.33.0**，共 **56 个 Skill**。整套安装，内部模块化，按任务加载。日常使用与同版本发行包共用一套通用核心；个人配置独立留在本地，升级不会覆盖。此版本汇集知识管理、自媒体创作与复盘、办公与管理，以及完整安装更新流程。远端下载附件以 GitHub Releases 当前发布的版本为准。
+本版 **3.34.1**，共 **58 个 Skill**。整套安装，内部模块化，按任务加载。日常使用与同版本发行包共用一套通用核心；个人配置独立留在本地，升级不会覆盖。下表列出知识管理、自媒体创作与复盘、办公与管理，以及安装更新能力。学员安装包以 GitHub Releases 当前发布的版本为准。
 
 ## 能做什么
 
@@ -11,7 +11,7 @@
 | 办公与管理 | `yl-ppt`、`yl-course-summary`、`yl-anti-entropy`、`yl-c-drive-cleanup`、`yl-openai-api-credits` | PPT 规划、制作与迭代，长视频总结（课程、访谈等）与 MD/PDF，磁盘膨胀排查、唯一文件、映射、归档与工程清场，C 盘缓存、更新残留与重复备份清理，以及用 OpenAI API 赠额运行模型任务 |
 | 安装更新 | `yl-skill-sync`、`yl-skill-maintainer`、[`yl-multi-end-update`](yl-multi-end-update/SKILL.md) | 整包安装/升级、校验、其他宿主共享映射，技能方法维护，以及 GitHub、客户端、工作台的多端更新 |
 
-四大板块包含知识管理 14 项、自媒体 33 项、办公与管理 5 项、安装与更新 3 项，另有总入口 1 项，共 56 个 Skill。写作与视频通过 `yl-media` 统一进入，不再作为平级板块。
+四大板块包含知识管理 14 项、自媒体 34 项、办公与管理 6 项、安装与更新 3 项，另有总入口 1 项，共 58 个 Skill。写作与视频通过 `yl-media` 统一进入，不再作为平级板块。
 
 单条口播可组合[口播基础剪辑](yl-remotion-talking-head-editor/SKILL.md)、[长视频文案逻辑重构](yl-long-video-script-structure/SKILL.md)、[字幕标题版式](yl-video-text-layout/SKILL.md)与[重点图解](yl-video-emphasis-graphics/SKILL.md)。后两项都可独立处理横屏或竖屏成片。
 

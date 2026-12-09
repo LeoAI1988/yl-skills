@@ -51,6 +51,34 @@ test("text phase accepts Markdown-only approved shape", () => {
   assert.equal(result.status, 0, result.stdout + result.stderr);
 });
 
+test("text and package enforce a character limit only when supplied", () => {
+  const dir = mkdtempSync(join(tmpdir(), "impact-optional-limit-"));
+  const md = join(dir, "article.md");
+  const html = join(dir, "article.html");
+  const cover = join(dir, "cover.png");
+  writeFileSync(md, "# 标题\n\n" + "文".repeat(3000));
+  writeFileSync(cover, ONE_PIXEL_PNG);
+  const built = runBuilder(["--input", md, "--output", html, "--cover", cover]);
+  assert.equal(built.status, 0, built.stderr);
+
+  for (const args of [
+    ["--phase", "text", "--md", md],
+    ["--phase", "package", "--md", md, "--html", html, "--cover", cover],
+  ]) {
+    const unlimited = run(args);
+    const exact = run([...args, "--max-chars", "3002"]);
+    assert.equal(unlimited.status, 0, unlimited.stdout);
+    assert.equal(exact.status, 0, exact.stdout);
+    assert.equal(JSON.parse(exact.stdout).checksTotal, JSON.parse(unlimited.stdout).checksTotal + 1);
+    const over = run([...args, "--max-chars", "3001"]);
+    assert.equal(over.status, 1);
+    assert.deepEqual(JSON.parse(over.stdout).failures, ["text_exceeds_max_chars"]);
+    const missing = run([...args, "--max-chars"]);
+    assert.equal(missing.status, 1);
+    assert.deepEqual(JSON.parse(missing.stdout).failures, ["invalid_max_chars"]);
+  }
+});
+
 test("text phase accepts UTF-8 Markdown with a BOM", () => {
   const dir = mkdtempSync(join(tmpdir(), "impact-text-bom-"));
   const md = join(dir, "article.md");

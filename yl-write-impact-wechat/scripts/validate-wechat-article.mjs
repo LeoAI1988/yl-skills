@@ -48,7 +48,7 @@ function normalizeHtml(html) {
 }
 
 function parseArguments(argv) {
-  const options = { maxChars: 2500 };
+  const options = {};
   for (let index = 0; index < argv.length; index += 1) {
     const flag = argv[index];
     const value = argv[index + 1];
@@ -100,7 +100,7 @@ function validate(options) {
     check(false, "missing_markdown_path");
     return { phase: options.phase, checksPassed, checksTotal, failures };
   }
-  if (!Number.isFinite(options.maxChars) || options.maxChars < 0) {
+  if (options.maxChars !== undefined && (!Number.isFinite(options.maxChars) || options.maxChars < 0)) {
     check(false, "invalid_max_chars");
     return { phase: options.phase, checksPassed, checksTotal, failures };
   }
@@ -114,10 +114,12 @@ function validate(options) {
   }
 
   const h1Count = markdown.split(/\r?\n/).filter((line) => /^#\s+\S/.test(line)).length;
-  const textLength = normalizeMarkdown(markdown).replace(/\s/g, "").length;
   const images = markdownImages(markdown);
   check(h1Count === 1, "exactly_one_h1_title");
-  check(textLength <= options.maxChars, "text_exceeds_max_chars");
+  if (options.maxChars !== undefined) {
+    const textLength = normalizeMarkdown(markdown).replace(/\s/g, "").length;
+    check(textLength <= options.maxChars, "text_exceeds_max_chars");
+  }
   if (options.phase === "text") check(images.length === 0, "text_phase_must_not_contain_images");
   if (options.ctaFile) {
     try {

@@ -1,0 +1,4 @@
+interface:
+  display_name: "yl · 飞书资料下载"
+  short_description: "批量下载飞书视频、PDF、附件，并把在线文档转成本地 Markdown"
+  default_prompt: "使用 $yl-feishu-download 把飞书知识库里的视频和资料归档到本地，并把可读文档转成 Markdown。"

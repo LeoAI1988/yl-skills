@@ -27,3 +27,7 @@
 来源账号、库名、排除来源 ID、领域、身份/表达偏好、本地软件位置属于个人配置。外部配置不能改变本次用户明确指令，也不授予云端写入权限。
 
 发布工作台分别通过 `publishing.douyin.config_file`、`publishing.channels.config_file` 与 `publishing.xiaohongshu.config_file` 指向安装者自己的外置配置；账号、素材、数据库、证据和桌面图标不进入核心。空白模板只保留字段，不预填账号或本机位置。平台配置及数据不可混用，配置存在也不授权上传或发表。
+
+## 写作协作接入
+
+`writing.collaboration.config_file` 指向核心外的模型与作者协作配置，使用字段见[协作协议](../../yl-writing/references/collaboration.md)。模型、服务地址、上游、凭据适配器、预算、作者定调和标杆ID都在个人层。`writing.reference_roots` 可登记额外文字资料的path、pattern、scope、authorship，模型仅能读获准登记资料。`writing.material_to_copy.reference_files` 保存个人认可样稿和完整反馈的位置，不随集群分发。配置存在不替代本次外传授权。

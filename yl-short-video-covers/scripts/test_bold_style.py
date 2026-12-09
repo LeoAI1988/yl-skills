@@ -18,11 +18,11 @@ def main():
                 "--title", "从想法|到作品",
                 "--yellow-terms", "作品", "--out", str(work/(name+".png")),
                 "--manifest-out", str(work/(name+".json")), *extra], capture_output=True)
-        def validate(name):
+        def validate(name, extra=()):
             return subprocess.run([sys.executable, "-X", "utf8", str(scripts/"validate_bold_cover.py"),
                 "--image", str(work/(name+".png")), "--manifest", str(work/(name+".json")),
                 "--expected-primary-title", "从想法到作品", "--expected-supplement", "",
-                "--source-mode", "video", "--check-line-overlap"], capture_output=True)
+                "--source-mode", "video", "--check-line-overlap", *extra], capture_output=True)
         for name in ("first", "repeat"):
             result=render(name)
             assert result.returncode == 0, result.stderr.decode(errors="replace")
@@ -35,12 +35,41 @@ def main():
         assert max(sizes) / min(sizes) >= 1.18, "equal-length lines lost size hierarchy"
         assert layout["titleTop"] == 190 and min(line["y"] for line in layout["lineStyles"]) > 115
         portrait = Image.new("RGBA", (300,400), (240,240,240,255))
-        portrait.save(work/"portrait.png")
-        assert render("portrait", ["--avatar", str(work/"portrait.png")]).returncode == 0
+        portrait.save(work/"portrait-cutout.png")
+        assert render("portrait", ["--avatar", str(work/"portrait-cutout.png")]).returncode == 0
         placement = json.loads((work/"portrait.json").read_text(encoding="utf-8"))["avatarPlacement"]
         x0,y0,x1,y1 = placement["visibleBounds"]
         assert (x0+x1)/2 > 1080*.65 and y0 > 1440*.4
         assert .18 < (x1-x0)*(y1-y0)/(1080*1440) < .38
+        assert validate("portrait").returncode == 0
+        assert validate("first", ["--min-title-width", "1080"]).returncode != 0
+        assert render("white", ["--accent", "none", "--yellow-terms", ""]).returncode == 0
+        assert validate("white").returncode == 0, "circuit decorations counted as yellow text"
+        # A bright portrait and the correct file hash used to hide a completely yellow headline.
+        path = work / "portrait.png"
+        metadata = json.loads((work / "portrait.json").read_text("utf-8"))
+        with Image.open(path) as source:
+            recolored = source.convert("RGB")
+        for line in metadata["lineStyles"]:
+            box = tuple(line["actualBounds"])
+            tile = recolored.crop(box)
+            mask = tile.getchannel("B").point(lambda v: 255 if v > 150 else 0)
+            tile.paste((255, 196, 0), (0, 0, *tile.size), mask)
+            recolored.paste(tile, box[:2])
+        recolored.save(path)
+        metadata["sha256"] = hashlib.sha256(path.read_bytes()).hexdigest()
+        (work / "portrait.json").write_text(json.dumps(metadata), encoding="utf-8")
+        failure = validate("portrait")
+        assert failure.returncode != 0 and b"white must occupy" in failure.stdout
+        # Same number of highlighted letters, different word within the same line.
+        assert render("wrong_word", ["--yellow-terms", "想"]).returncode == 0
+        path = work / "wrong_word.json"
+        metadata = json.loads(path.read_text("utf-8"))
+        metadata["yellowTerms"] = ["法"]
+        path.write_text(json.dumps(metadata), encoding="utf-8")
+        failure = validate("wrong_word")
+        assert failure.returncode != 0 and b"wrong color" in failure.stdout
+        assert render("split_keyword", ["--yellow-terms", "法到"]).returncode != 0
         assert render("three", ["--supplement", "立即行动"]).returncode == 0
         result = subprocess.run([sys.executable, "-X", "utf8", str(scripts/"validate_bold_cover.py"),
             "--image", str(work/"three.png"), "--manifest", str(work/"three.json"),

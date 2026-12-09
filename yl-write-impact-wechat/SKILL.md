@@ -7,7 +7,7 @@ description: Use when drafting, revising, or packaging Chinese WeChat Official A
 
 ## 共同写作约束（每次必读）
 
-起稿前读取并执行 [写作公共约束](references/writing-foundation.md) 及其完整规则；直接调用本 Skill 也必须执行写前、写后和交付检查。它约束所有框架与风格，保护用户原话和有效修辞。下文或旧参考中的绝对词句禁令与它冲突时，以公共规则的语义裁决为准；脚本命中不能替代审稿。
+遵循 [写作公共约束](references/writing-foundation.md) 的原话与来源边界，以及 [统一协作协议](../yl-writing/references/collaboration.md) 的执笔、检索与原稿保存机制。审稿意见在正文外，不自动改写执笔者原文；本人表达和当前任务优先。
 
 
 公开版保留高冲击判断、事实推进和作者原话的方法。用户也可能将这一方向称为“咪蒙风格”；这里提供高层叙事机制，不复制具体作者的身份、签名或独特受保护表达。
@@ -29,7 +29,7 @@ description: Use when drafting, revising, or packaging Chinese WeChat Official A
 - 历史暗示、商业案例和典故融在同一条主线上，点到为止；不逐项对标，不把寓意解释干。
 - 不替读者说“谁是脊梁”或“让人后背发凉”。用事实、力量对比和停顿形成共鸣。
 - 少分节，一气呵成；只有进入安装教程等阅读任务切换时才使用小标题。
-- 公众号默认1800个中文非空白字符以内，2000为硬上限；用户明确要求长篇时例外。
+- 篇幅服从当次任务与相关认可作品，不设统一1800/2000字门槛。
 
 交付必须分两阶段：
 
@@ -42,18 +42,18 @@ description: Use when drafting, revising, or packaging Chinese WeChat Official A
 
 1. 从任务中提取主题、读者、篇幅、核心判断、必须保留内容、禁用内容和结尾。
 2. 素材来自 Get笔记时，使用安装者已配置并授权的笔记连接器，或读取安装者导出的原始 Markdown/逐字稿。搜索后读取笔记详情；Get笔记录音以 `data.note.audio.original` 为第一证据，不用摘要代替逐字稿。没有连接器时使用导出文件，不要求安装未列明的私人 Skill。
-3. 阅读 [references/sourcing-and-claims.md](references/sourcing-and-claims.md)，建立来源边界、原话金句库和主张台账。
-4. 阅读 [references/style-contract.md](references/style-contract.md)，先用原话搭结构，再写正文。
+3. 阅读 [references/sourcing-and-claims.md](references/sourcing-and-claims.md)，保留实际采用来源的归属与定位；工具回执可以复用。
+4. 阅读 [references/style-contract.md](references/style-contract.md)，由执笔者根据完整素材和作者定调组织正文，不要求执行端预制段落框架。
 5. 输出或保存唯一一份 `.md`。不加入 Markdown 图片、不调用图片工具、不创建或更新 HTML。
 6. 结尾使用安装者本轮提供或确认的署名与 CTA。未提供时自然收束，不添加原作者的固定结尾、赠品入口或联系方式。需要逐字校验结尾时，把确认的结尾单独保存到项目里的 `CTA.txt`，给校验器和 HTML 构建器追加 `--cta-file CTA.txt`。
 
 7. 执行文字校验：
 
    ```powershell
-   node scripts/validate-wechat-article.mjs --phase text --md ARTICLE.md --max-chars 1800
+   node scripts/validate-wechat-article.mjs --phase text --md ARTICLE.md
    ```
 
-   按任务篇幅修改 `--max-chars`。校验失败则继续修改同一份 Markdown。
+   当次任务明确字数上限时，文字和成品校验均追加 `--max-chars 数字`。核对具体问题，正文修改由作者或原执笔者完成并另存版本，不因风格候选强制改稿。
 8. 按本次授权衔接包装。用户交来定稿并要求排版或入草稿箱时，直接使用该版本。仍在讨论文字、只要求记录意见时，等作者明确要求再改。
 
 ## 阶段B：定稿后完整包装
@@ -72,7 +72,7 @@ description: Use when drafting, revising, or packaging Chinese WeChat Official A
 5. 执行成品校验：
 
    ```powershell
-   node scripts/validate-wechat-article.mjs --phase package --md ARTICLE.md --html ARTICLE.html --cover assets/cover.png --max-chars 1800
+   node scripts/validate-wechat-article.mjs --phase package --md ARTICLE.md --html ARTICLE.html --cover assets/cover.png
    ```
 
 6. 检查封面下载、标题和正文各自的复制范围。用户要求入草稿时，按[微信草稿写入与回读](references/official-account-draft.md)逐篇继续。区分本地校验、接口回读和微信编辑器目视检查。
@@ -89,15 +89,15 @@ description: Use when drafting, revising, or packaging Chinese WeChat Official A
 |---|---|
 | 原话 | 有辨识度的口语、动作和比喻仍然属于作者 |
 | 标题 | 核心事件/对象＋明确判断，必要时带读者后果 |
-| 开头 | 前约100字立住判断并交代具体事件 |
-| 节奏 | 事件推进 → 人话解释 → 短句停顿 → 意义自然浮现 |
-| 结构 | 事件 → 差异 → 第一性原理 → 力量与局面 → 必要行动 |
+| 开头 | 尽早让读者理解具体对象、判断及继续读的理由 |
+| 节奏 | 信息与情绪随内容推进，长短句与停顿有作用 |
+| 结构 | 按本题材料形成完整论述，不强制科技稿顺序或行动尾句 |
 | 主张 | 事实、亲历、判断、营销口径和第三方信息已分层 |
 | 交付 | 未定稿只有 Markdown；定稿后各版本从同一母版派生 |
 
 ## 红线自检
 
-出现任一项，立即停在阶段A继续修改：
+发现以下实际问题时，记录在正文外并交给作者或原执笔者处理：
 
 - 先按摘要写完，再找原话装饰。
 - 用工整排比、抽象总结覆盖作者口语。

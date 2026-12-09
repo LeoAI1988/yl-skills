@@ -162,6 +162,15 @@ def text_width(draw: ImageDraw.ImageDraw, text: str, font: ImageFont.FreeTypeFon
     return box[2] - box[0]
 
 
+def yellow_character_count(lines: list[str], terms: list[str]) -> int:
+    count = 0
+    for line in lines:
+        for text, highlighted in split_terms(line, terms):
+            if highlighted:
+                count += sum(char.isalnum() for char in text)
+    return count
+
+
 def measured_line_width(
     draw: ImageDraw.ImageDraw,
     line: str,
@@ -371,17 +380,12 @@ def render(args: argparse.Namespace) -> dict[str, object]:
     if args.accent == "yellow" and not yellow:
         raise ValueError("Select 1-3 yellow keywords; white is the main text color")
     units = [c for c in title_plain if c.isalnum()]
-    marked = set()
-    for term in yellow:
-        offset = 0
-        while (at := title_plain.find(term, offset)) >= 0:
-            marked.update(i for i in range(at, at+len(term)) if title_plain[i].isalnum())
-            offset = at + len(term)
-    if len(marked) > math.ceil(len(units)/3):
+    marked = yellow_character_count(lines, list(yellow))
+    if marked > math.ceil(len(units)/3):
         raise ValueError("Yellow emphasis exceeds approximately one third of the headline")
     for term in boxed | yellow:
-        if term not in title_plain:
-            raise ValueError(f"Highlighted term is not present in title: {term}")
+        if not any(term in line for line in lines):
+            raise ValueError(f"Highlighted term must occur within a title line: {term}")
 
     background = prepared_background(args.width, args.height, args.background)
     draw = ImageDraw.Draw(background)
@@ -542,7 +546,7 @@ def render(args: argparse.Namespace) -> dict[str, object]:
         "styleVersion": STYLE_VERSION,
         "outline": {"align": "outside", "width": 9},
         "textureVisiblePixels": texture_pixels(final),
-        "yellowCharacterCount": len(marked),
+        "yellowCharacterCount": marked,
         "headlineCharacterCount": len(units),
         "accent": args.accent,
         "image": str(args.out.resolve()),

@@ -18,6 +18,7 @@ python -B scripts/workbench/server.py --config /absolute/path/workbench-config.j
 | `tag_pool` | 至少 5 个不同标签，不带井号 |
 | `collections` | 界面预置合集；执行时重新核对平台实际合集 |
 | `codex` | 本机已安装并登录的 Codex CLI 绝对路径，可省略并从 PATH 查找 |
+| `executor` | 可选本机执行设置。`models` 将额外的 Codex 模型 ID 映射到面板名称，`default_model` 与 `reasoning_effort` 指定新批次默认值 |
 | `ffprobe` | 本机 ffprobe 绝对路径；缺失时显示未知时长 |
 | `icon` | 可选个人 PNG 图标绝对路径 |
 | `initial_folders` | 可选已授权的素材文件夹数组 |

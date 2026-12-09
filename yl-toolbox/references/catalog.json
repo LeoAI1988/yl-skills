@@ -1,5 +1,5 @@
 {
-  "version": "3.33.0",
+  "version": "3.34.1",
   "skills": [
     {
       "name": "yl-ai-dialogue-video",
@@ -40,7 +40,7 @@
     {
       "name": "yl-case-to-article",
       "description": "将真实项目、操作记录、口述视频与效果数据整理成完整案例文章。适用于项目复盘转公众号、无稿口播剪辑案例、工具使用教程和 GitHub 案例宣传，串联痛点、目的、实际过程、前后对照、证据、用法与使用场景。",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -77,7 +77,7 @@
     {
       "name": "yl-chekhov-deep-writing",
       "description": "基于可追溯的契诃夫俄文原著、已验证的高层写作机制和受约束的语言外壳，完成中文公众号文章、短视频连续口播、朋友圈、人物故事、观点稿与现实材料改写。用户要求克制而锋利的人性观察、让细节约束判断、保留反例与未尽后果，或明确要求使用契诃夫研究线时使用；不用于逐句仿写、复刻人物情节、冒充中文出版译本或无材料补写现实事实。",
-      "version": "3.4.1",
+      "version": "3.4.2",
       "category": "media",
       "role": "member",
       "license": "Apache-2.0 AND CC-BY-4.0 AND CC-BY-SA-4.0",
@@ -104,7 +104,7 @@
     {
       "name": "yl-data-driven-copy",
       "description": "依据本人视频号播放与成交记录、完整逐字稿和知识表达资产写新口播文案。支持无新素材的成交母稿续写，以及新灵感、新闻或外部文章融合。用户要求数据驱动写稿、爆款成交文案或明确调用本技能时使用。",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "media",
       "role": "member",
       "license": "MIT AND CC-BY-4.0",
@@ -114,11 +114,20 @@
     {
       "name": "yl-douyin-publisher",
       "description": "核对本地成片与抖音已发作品的实际画面，排除重复，按时刻表定时发布，并使用已有封面、来源标题、相关标签和合集。支持本地多文件夹发布工作台、均分排期及中断后的核验。用于抖音发布和排期，不用于视频号发布或剪辑。",
-      "version": "1.4.3",
+      "version": "1.4.4",
       "category": "media",
       "role": "member",
       "license": "MIT",
       "subcategory": "publishing"
+    },
+    {
+      "name": "yl-feishu-download",
+      "description": "从飞书知识库、文档和妙记批量下载视频、PDF、附件，并把在线文档重建为本地 Markdown（保留标题层级、表格、代码块和图片）。适用于整页资料归档、离线备份，以及页面提示“下载按钮禁用但可预览”的受限资料。",
+      "version": "1.0.0",
+      "category": "office",
+      "role": "member",
+      "license": "MIT",
+      "subcategory": "file-management"
     },
     {
       "name": "yl-knowledge",
@@ -252,6 +261,16 @@
       "version": "1.0.0"
     },
     {
+      "name": "yl-material-to-copy",
+      "description": "从完整素材与作者定调写一条或多条口播、公众号文案。支持外部新观点与本人表达融合、原话直投、拆题与反馈修订；素材选择和成文交给同一执笔者。",
+      "version": "1.1.0",
+      "category": "media",
+      "role": "member",
+      "license": "MIT",
+      "subcategory": "writing",
+      "writing_foundation": "independent"
+    },
+    {
       "name": "yl-media",
       "description": "YL 自媒体统一入口。写作、朋友圈图文、定稿文章转旁白图解视频、数字分身剧情短视频、视频剪辑、封面、工作场景系列海报、成片归档、平台发布、视频号与公众号采集复盘先由这里分流，并把本人文稿及复盘结果交回知识库。",
       "version": "3.9.1",
@@ -298,7 +317,7 @@
     {
       "name": "yl-presenter-board-style",
       "description": "从参考录屏学习横屏人物图解风格，给真人口播制作右侧圆角人物窗、左侧动态图解、大人像转场和双语字幕。支持按个人预设名称复用，同 YL 口播精剪共用时间轴。",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -315,7 +334,7 @@
     {
       "name": "yl-remotion-talking-head-editor",
       "description": "真人口播基础剪辑，支持横竖屏和任意时长。负责逐字稿、字词气口、原声、一次变速、执行剪辑时间轴与审片。可单用或接入长稿重构、课程、访谈、多条切片、字幕标题版式及重点图解。",
-      "version": "3.11.1",
+      "version": "3.11.2",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -342,7 +361,7 @@
     {
       "name": "yl-short-video-covers",
       "description": "从截图、文案、照片、视频或原帧制作1080×1440短视频封面。可选黑底黄白字科技大字、实景大字和半透明原帧。实景大字保留原片光线与人物，按参考图用通栏或侧排黄白斜体大字配内容卡。",
-      "version": "3.3.1",
+      "version": "3.3.2",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -412,7 +431,7 @@
     {
       "name": "yl-wechat-moments",
       "description": "把本人公众号文章、口述稿或已有文稿压缩成保留原话与完整论述的朋友圈文案，并按需求制作配图、沿认可版本局部改图。适用于朋友圈短文和图文整套；不代发朋友圈，不把原文改成金句摘要。",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -430,7 +449,7 @@
     {
       "name": "yl-write-impact-wechat",
       "description": "Use when drafting, revising, or packaging Chinese WeChat Official Account opinion, trend, or marketing articles from recordings, transcripts, notes, or the author's prior writing, especially when the user asks to preserve original phrases, remove generic AI prose, strengthen rapid-fire rhythm, create a high-impact opening, or use a 暴击风格.",
-      "version": "3.5.0",
+      "version": "3.5.2",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -438,8 +457,8 @@
     },
     {
       "name": "yl-write-voice-led-wechat",
-      "description": "将本人完整口述或视频脚本整理成公众号文章，保留原话、力度和思想推进，按需用本人材料补缺。支持从最新手改定稿连续完成封面、配图、排版和已授权的公众号草稿箱保存与核验。写作可选契诃夫、暴击观点或自带编辑模式。",
-      "version": "3.5.0",
+      "description": "将本人完整口述或视频脚本整理成公众号文章，保留原话、力度、完整思想推进与真实例子；定稿后按授权交接既有封面、排版及公众号草稿流程。",
+      "version": "3.5.1",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -447,8 +466,8 @@
     },
     {
       "name": "yl-writing",
-      "description": "yl 自媒体板块的写作子入口，由 yl-media 分流进入。处理真实案例与项目过程成文、口述稿转公众号、朋友圈文案与配图、写文章、改稿或已指定文风，保留原稿并执行公共写作约束。",
-      "version": "3.6.0",
+      "description": "YL 写作统一入口。按素材、作者定调与个人原文协作成文，支持外部新观点融合、口播、公众号、成交母稿延续、案例和朋友圈；执笔模型自主检索并保留原稿，审校意见在正文外。",
+      "version": "3.7.1",
       "category": "media",
       "role": "router",
       "license": "MIT",

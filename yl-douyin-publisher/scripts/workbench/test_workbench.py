@@ -99,6 +99,26 @@ class Checks(unittest.TestCase):
         default_args=self.r.command({},f)
         self.assertEqual(default_args[default_args.index('--model')+1],'gpt-6-astra')
         with self.assertRaises(ValueError):execution('unknown-model')
+    def test_local_executor_default_applies_only_to_new_batches(self):
+        self.config['executor']={
+            'models':{'gpt-6.2-sol':'GPT-6.2 Sol'},
+            'default_model':'gpt-6.2-sol',
+            'reasoning_effort':'medium',
+        }
+        job,folder=self.job()
+        expected={'driver':'Codex','model':'gpt-6.2-sol','reasoning_effort':'medium'}
+        self.assertEqual(self.r.health()['default'],expected)
+        self.assertIn({'id':'gpt-6.2-sol','name':'GPT-6.2 Sol'},self.r.health()['models'])
+        self.assertEqual(json.loads((folder/'queue.json').read_text())['executor'],expected)
+        for batch,model,effort in [
+            (job,'gpt-6.2-sol','medium'),
+            ({'executor':execution('gpt-6.1-sol','xhigh')},'gpt-6.1-sol','xhigh'),
+            ({},'gpt-6-astra','high'),
+        ]:
+            with self.subTest(model=model):
+                args=self.r.command(batch,folder)
+                self.assertEqual(args[args.index('--model')+1],model)
+                self.assertEqual(args[args.index('-c')+1],f'model_reasoning_effort="{effort}"')
     def test_reasoning_levels_reach_cli_and_manifest(self):
         for model in ['gpt-6-astra','gpt-6.1-sol']:
             for effort in ['medium','high','xhigh']:
@@ -188,7 +208,12 @@ class Checks(unittest.TestCase):
         tags=matching_tags('Codex自动化','',self.config['tag_pool'],'x');self.assertEqual(len(set(tags)),5);self.assertIn('Codex',tags)
     def test_http_media_and_csrf(self):
         with socket.socket() as sock:sock.bind(('127.0.0.1',0));port=sock.getsockname()[1]
-        config={**self.config,'port':port};path=self.root/'config.json';path.write_text(json.dumps(config));base=f'http://127.0.0.1:{port}'
+        executor={
+            'models':{'gpt-6.2-sol':'GPT-6.2 Sol'},
+            'default_model':'gpt-6.2-sol',
+            'reasoning_effort':'medium',
+        }
+        config={**self.config,'port':port,'executor':executor};path=self.root/'config.json';path.write_text(json.dumps(config));base=f'http://127.0.0.1:{port}'
         proc=subprocess.Popen([__import__('sys').executable,'-B',str(Path(__file__).with_name('server.py')),'--config',str(path)],stdout=subprocess.DEVNULL,stderr=subprocess.PIPE,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
         try:
             for _ in range(50):
@@ -196,6 +221,11 @@ class Checks(unittest.TestCase):
                     with urllib.request.urlopen(base,timeout=.5) as r:html=r.read().decode();break
                 except OSError:time.sleep(.05)
             else:self.fail('Local server did not start')
+            with urllib.request.urlopen(base+'/api/state') as response:
+                executor_state=json.load(response)['executor']
+            self.assertEqual(executor_state['default']['model'],'gpt-6.2-sol')
+            self.assertEqual(executor_state['default']['reasoning_effort'],'medium')
+            self.assertIn({'id':'gpt-6.2-sol','name':'GPT-6.2 Sol'},executor_state['models'])
             token=re.search(r'name="csrf-token" content="([^"]+)"',html)[1];a=self.s.get('assets')[0]
             req=urllib.request.Request(base+'/media?id='+a['id'],headers={'Range':'bytes=1-4'})
             with urllib.request.urlopen(req) as r:self.assertEqual(r.status,206);self.assertEqual(r.read(),Path(a['video']).read_bytes()[1:5])

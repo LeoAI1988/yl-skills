@@ -1,0 +1,18 @@
+{
+  "model": "provider/model-id",
+  "url": "https://openrouter.ai/api/v1/chat/completions",
+  "response_provider": "Expected response provider name",
+  "provider_options": {
+    "only": ["provider-slug"],
+    "allow_fallbacks": false,
+    "require_parameters": true
+  },
+  "api_key_env": "OPENROUTER_API_KEY",
+  "effort": "medium",
+  "max_tokens": null,
+  "timeout_seconds": 240,
+  "author": {
+    "method": "Author materials and the current direction are primary",
+    "benchmarks": []
+  }
+}

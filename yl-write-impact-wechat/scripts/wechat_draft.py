@@ -86,9 +86,8 @@ def same_image(session, returned, uploaded, original):
 def prepare(args):
     validator = Path(__file__).with_name("validate-wechat-article.mjs")
     cover = (args.md.parent / args.cover).resolve()
-    # The approved text is the length baseline for packaging.
     cmd = ["node", str(validator), "--phase", "package", "--md", str(args.md),
-           "--html", str(args.html), "--cover", str(cover), "--max-chars", str(args.md.stat().st_size)]
+           "--html", str(args.html), "--cover", str(cover)]
     if args.cta_file:
         cmd.extend(["--cta-file", str(args.cta_file)])
     subprocess.run(cmd, check=True)

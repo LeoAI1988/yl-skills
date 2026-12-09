@@ -93,16 +93,16 @@ node scripts/build-wechat-html.mjs --input ARTICLE.md --output ARTICLE.html --co
 阶段A：
 
 ```powershell
-node scripts/validate-wechat-article.mjs --phase text --md ARTICLE.md --max-chars 2500
+node scripts/validate-wechat-article.mjs --phase text --md ARTICLE.md
 ```
 
 阶段B：
 
 ```powershell
-node scripts/validate-wechat-article.mjs --phase package --md ARTICLE.md --html ARTICLE.html --cover assets/cover.png --max-chars 2500
+node scripts/validate-wechat-article.mjs --phase package --md ARTICLE.md --html ARTICLE.html --cover assets/cover.png
 ```
 
-调整 `--max-chars` 以符合当轮明确篇幅。
+两阶段均按当轮要求校验。明确限 2500 字时，在相应命令后追加 `--max-chars 2500`。
 
 ## 最终目录
 

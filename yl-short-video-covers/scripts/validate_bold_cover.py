@@ -10,9 +10,10 @@ import re
 import sys
 import math
 from tech_background import texture_pixels, prepared_background, STYLE_VERSION, BACKGROUND_ID, BACKGROUND_SHA256
+from render_bold_cover import avatar_layer, render_line_image, yellow_character_count
 from pathlib import Path
 
-from PIL import Image
+from PIL import Image, ImageChops, ImageDraw, ImageFont
 
 
 def parse_args() -> argparse.Namespace:
@@ -36,15 +37,58 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument("--width", type=int, default=1080)
     parser.add_argument("--height", type=int, default=1440)
+    parser.add_argument("--min-title-width", type=int,
+                        help="Planned minimum visible glyph width of the widest line, in output pixels")
     args = parser.parse_args()
     if not args.expected_title and not args.expected_primary_title:
         parser.error("pass --expected-title or --expected-primary-title")
+    if args.min_title_width is not None and not 0 < args.min_title_width <= args.width:
+        parser.error("minimum title width must be within the canvas")
     return args
 
 
 def visible_content_units(text: str) -> int:
     """Count visible letters, numbers, and CJK characters for density checks."""
     return len(re.findall(r"[\w\u3400-\u9fff]", text, flags=re.UNICODE))
+
+
+def measure_headline(image, plate, line_styles, terms, font_path, excluded_portrait=None):
+    # Only ink brighter than the same position on the text-free plate counts.
+    # Dark outlines over circuit details and a light shirt are not title pixels.
+    added = ImageChops.subtract(image.convert("L"), plate.convert("L"))
+    visible = added.point(lambda value: 255 if value > 24 else 0)
+    if excluded_portrait:
+        ImageDraw.Draw(visible).rectangle(excluded_portrait, fill=0)
+    red, green, blue = image.split()
+    white = ImageChops.darker(ImageChops.darker(red, green), blue).point(
+        lambda value: 255 if value >= 232 else 0)
+    warm = ImageChops.subtract(red, blue).point(lambda value: 255 if value > 80 else 0)
+    yellow = ImageChops.darker(red.point(lambda v: 255 if v > 200 else 0),
+                               green.point(lambda v: 255 if v > 120 else 0))
+    white = ImageChops.darker(white, visible)
+    yellow = ImageChops.darker(ImageChops.darker(yellow, warm), visible)
+    rows = []
+    for style in line_styles:
+        box = style["actualBounds"]
+        white_line, yellow_line = white.crop(box), yellow.crop(box)
+        bounds = ImageChops.lighter(white_line, yellow_line).getbbox()
+        wrong_color = 0
+        if font_path and terms:
+            font = ImageFont.truetype(str(font_path), style["fontSize"])
+            planned = render_line_image(style["text"], font, set(), set(terms), 0)
+            planned = planned.crop(planned.getchannel("A").getbbox())
+            if planned.size != white_line.size:
+                raise ValueError("rendered glyph bounds differ from the recorded font and line layout")
+            solid = planned.getchannel("A").point(lambda v: 255 if v == 255 else 0)
+            white_face = planned.getchannel("B").point(lambda v: 255 if v >= 240 else 0)
+            gold_face = ImageChops.subtract(planned.getchannel("R"), planned.getchannel("B"))
+            gold_face = gold_face.point(lambda v: 255 if v >= 240 else 0)
+            swapped = ImageChops.lighter(ImageChops.darker(white_face, yellow_line),
+                                         ImageChops.darker(gold_face, white_line))
+            wrong_color = ImageChops.darker(solid, swapped).histogram()[255]
+        rows.append((white_line.histogram()[255], yellow_line.histogram()[255],
+                     bounds[2] - bounds[0] if bounds else 0, wrong_color))
+    return rows
 
 
 def main() -> None:
@@ -64,6 +108,7 @@ def main() -> None:
 
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     fixed = manifest.get("fixedPortrait")
+    portrait_layer = None
     if args.portrait_layout and not fixed:
         errors.append("independent fixed portrait expectation requires fixedPortrait evidence")
     if fixed:
@@ -72,7 +117,7 @@ def main() -> None:
         else:
             try:
                 from fixed_portrait import fixed_portrait_layer
-                _, expected = fixed_portrait_layer(manifest["avatar"], (args.width, args.height), args.portrait_layout)
+                portrait_layer, expected = fixed_portrait_layer(manifest["avatar"], (args.width, args.height), args.portrait_layout)
                 for key in ("layoutSha256", "avatarSha256", "x", "y", "width", "height", "approvedRightCropPx", "pixelMaskSha256", "referenceSha256"):
                     if fixed.get(key) != expected.get(key):
                         errors.append("fixed portrait differs: " + key)
@@ -92,14 +137,6 @@ def main() -> None:
         colors = preview.getcolors(maxcolors=270 * 360)
         if colors is not None and len(colors) < 16:
             errors.append("image appears visually sparse or corrupted")
-        yellow_pixels = sum(
-            1 for red, green, blue in preview.getdata() if red > 200 and 120 < green < 235 and blue < 80
-        )
-        white_pixels = sum(1 for red, green, blue in preview.getdata() if red > 220 and green > 220 and blue > 215)
-        if manifest.get("accent") == "yellow" and yellow_pixels < 350:
-            errors.append(f"insufficient yellow accent pixels: {yellow_pixels}")
-        if white_pixels < 350:
-            errors.append(f"insufficient white headline pixels: {white_pixels}")
 
     if manifest.get("style") != "outlined-tech":
         errors.append("missing outlined technology style; legacy solid-black output is not accepted")
@@ -118,21 +155,18 @@ def main() -> None:
     title = manifest.get("title", "")
     if "".join(lines) != title:
         errors.append("line text does not reconstruct exact headline")
-    marked = set()
-    for term in manifest.get("yellowTerms", []):
-        if not term:
-            errors.append("empty yellow keyword")
-            continue
-        offset = 0
-        while (at := title.find(term, offset)) >= 0:
-            marked.update(i for i in range(at, at+len(term)) if title[i].isalnum())
-            offset = at + len(term)
-    if len(marked) > math.ceil(sum(c.isalnum() for c in title)/3):
+    terms = manifest.get("yellowTerms", [])
+    accent = manifest.get("accent")
+    if accent not in ("yellow", "none") or bool(terms) != (accent == "yellow"):
+        errors.append("accent and selected yellow keywords must agree")
+    for term in terms:
+        if not term or not any(term in line for line in lines):
+            errors.append("each yellow keyword must occur within a title line")
+    if yellow_character_count(lines, terms) > math.ceil(sum(c.isalnum() for c in title)/3):
         errors.append("yellow emphasis exceeds one third of headline, rounded up")
     with Image.open(args.image) as rendered:
         # Exclude measured visible text and portrait bounds, rather than reserving
         # a fixed corridor that can legitimately contain large lower-left words.
-        from PIL import ImageDraw, ImageChops
         expected = prepared_background(args.width, args.height).convert("RGB")
         sample = Image.new("L", expected.size, 255)
         draw = ImageDraw.Draw(sample)
@@ -140,8 +174,7 @@ def main() -> None:
         portrait = manifest.get("avatarPlacement", {}).get("visibleBounds")
         if manifest.get("avatar") and not portrait:
             errors.append("portrait visible bounds missing")
-        if portrait: boxes.append(portrait)
-        for box in boxes:
+        for box in boxes + ([portrait] if portrait else []):
             if (not isinstance(box, list) or len(box) != 4
                     or any(not isinstance(v, (int, float)) or not math.isfinite(v) for v in box)):
                 errors.append("measured visible bounds missing or invalid")
@@ -160,6 +193,45 @@ def main() -> None:
         bad = ImageChops.multiply(worst.point(lambda v: 255 if v > 2 else 0),sample).histogram()[255]
         if samples and bad / samples > .02:
             errors.append("exposed background pixels differ from the approved master")
+        if not boxes or [row.get("text") for row in manifest.get("lineStyles", [])] != lines:
+            errors.append("each title line needs measured bounds for ink verification")
+        if not errors:
+            placement = manifest.get("avatarPlacement", {})
+            avatar = manifest.get("avatar")
+            if (avatar and not fixed and Path(avatar).is_file()
+                    and all(key in placement for key in ("scale", "xShift", "yShift"))):
+                portrait_layer = avatar_layer(Path(avatar), expected.size, placement["scale"],
+                                              placement["xShift"], placement["yShift"])
+            if portrait_layer is not None:
+                expected = Image.alpha_composite(expected.convert("RGBA"), portrait_layer).convert("RGB")
+            # Older adaptive manifests may travel without the external cutout.
+            excluded = portrait if avatar and portrait_layer is None else None
+            font_path = Path(manifest["font"]) if manifest.get("font") else None
+            if font_path and not font_path.is_file():
+                font_path = None
+            try:
+                rows = measure_headline(rendered.convert("RGB"), expected, manifest["lineStyles"],
+                                        terms, font_path, excluded)
+            except (KeyError, ValueError, OSError) as error:
+                errors.append(f"headline ink check failed: {error}")
+                rows = []
+        if not errors:
+            white_area = sum(white for white, _, _, _ in rows)
+            yellow_area = sum(yellow for _, yellow, _, _ in rows)
+            widest = max(width for _, _, width, _ in rows)
+            print(f"TITLE_INK white_share={white_area / max(1, white_area + yellow_area):.1%} "
+                  f"widest_line_px={widest} color_check={'glyph' if font_path and terms else 'line'}")
+            if white_area <= yellow_area:
+                errors.append("white must occupy the majority of the visible headline ink")
+            for line, (white, yellow, _, wrong_color) in zip(lines, rows):
+                if not white and not yellow:
+                    errors.append(f"no visible headline ink in line: {line}")
+                if bool(yellow) != any(term in line for term in terms):
+                    errors.append(f"actual yellow ink differs from selected keywords in line: {line}")
+                if wrong_color:
+                    errors.append(f"wrong color on keyword or surrounding glyphs in line: {line}")
+            if args.min_title_width is not None and widest < args.min_title_width:
+                errors.append(f"widest visible title line is {widest}px, planned minimum is {args.min_title_width}px")
     if any(abs(x.get("angle", 0)) > 0.001 for x in manifest.get("lineStyles", [])):
         errors.append("rotated text is not part of technology cover style")
 

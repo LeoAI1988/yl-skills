@@ -1,4 +1,4 @@
 interface:
   display_name: "yl 自媒体·写作"
-  short_description: "自媒体下的写作子入口，保留本人原稿与表达，按任务需要组织文章"
-  default_prompt: "使用 $yl-media 进入写作分支，再由 $yl-writing 根据我的原稿和要求完成文章。"
+  short_description: "完整素材与作者定调，执笔模型自主查库、融合成文，原稿和审校分开"
+  default_prompt: "使用 $yl-writing，先读完整素材和我的原话，按需要查我的原文与认可作品，用同一执笔者完成并保存模型原稿。"

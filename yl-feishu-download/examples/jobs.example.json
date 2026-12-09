@@ -1,0 +1,30 @@
+{
+  "site": "https://<租户>.feishu.cn/",
+  "jobs": [
+    {
+      "name": "示例资料.pdf",
+      "kind": "pdf",
+      "token": "<file_token>",
+      "version": "<data_version>",
+      "path": "01_资料/示例资料.pdf"
+    },
+    {
+      "name": "示例回放.mp4",
+      "kind": "video",
+      "token": "<file_token>",
+      "path": "02_回放/01_示例回放.mp4"
+    },
+    {
+      "name": "示例妙记.mp4",
+      "kind": "minutes",
+      "token": "<preview_token>",
+      "path": "02_回放/02_示例妙记.mp4"
+    },
+    {
+      "name": "原始链接文件.zip",
+      "kind": "url",
+      "url": "https://example.com/file.zip",
+      "path": "03_附件/原始链接文件.zip"
+    }
+  ]
+}

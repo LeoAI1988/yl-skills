@@ -19,6 +19,10 @@ def resolve_style(style, profile=None):
     result = read(path)
     if result.get("schema") != 1:
         raise ValueError("Expected a version 1 presenter-board preset.")
+    if "watermark" in result:
+        mark = result["watermark"]
+        for face in [mark, *mark.get("caption_guard", {}).get("lines", [])]:
+            face["font_file"] = str((path.parent / Path(face["font_file"]).expanduser()).resolve())
     return result
 
 
@@ -37,6 +41,8 @@ def geometry(preset, width, height):
     layout = {"width": width, "height": height, "windows": windows,
             "caption_centres": [round(v * height) for v in lines],
             "palette": preset["palette"], "style": preset["name"]}
+    if "watermark" in preset:
+        layout["watermark"] = preset["watermark"]
     opening = preset.get("opening")
     if opening and opening.get("mode") == "fullscreen_to_split":
         if float(opening["transition_seconds"]) <= 0:
@@ -52,6 +58,18 @@ if __name__ == "__main__":
     parser.add_argument("--profile")
     parser.add_argument("--width", type=int, default=1920)
     parser.add_argument("--height", type=int, default=1080)
+    parser.add_argument("--texture-out", type=Path, help="Render the shared, text-pattern background PNG.")
+    parser.add_argument("--captions", type=Path, help="Final UTF-8 SRT with the actual subtitle lines.")
+    parser.add_argument("--no-captions", action="store_true", help="Prepare a background for a caption-free video.")
     args = parser.parse_args()
-    print(json.dumps(geometry(resolve_style(args.style, args.profile), args.width, args.height),
-                     ensure_ascii=False, indent=2))
+    layout = geometry(resolve_style(args.style, args.profile), args.width, args.height)
+    if args.captions and args.no_captions:
+        parser.error("Choose --captions or --no-captions.")
+    if args.texture_out:
+        from texture import render_background
+        if not args.no_captions and not args.captions and layout.get("watermark", {}).get("caption_guard"):
+            parser.error("The preset protects subtitle regions. Supply --captions or --no-captions.")
+        layout["rendered_texture"] = render_background(layout, args.captions, args.texture_out)
+    elif args.captions or args.no_captions:
+        parser.error("Subtitle inputs apply to --texture-out.")
+    print(json.dumps(layout, ensure_ascii=False, indent=2))

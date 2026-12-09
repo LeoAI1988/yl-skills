@@ -1,16 +1,24 @@
 {
   "name": "yl-toolbox-cluster",
-  "version": "3.33.0",
-  "date": "2026-11-28",
+  "version": "3.34.1",
+  "date": "2026-12-09",
   "skills": {
+    "yl-material-to-copy": {
+      "version": "1.1.0",
+      "category": "media",
+      "role": "member",
+      "license": "MIT",
+      "subcategory": "writing",
+      "writing_foundation": "independent"
+    },
     "yl-toolbox": {
-      "version": "3.12.1",
+      "version": "3.12.2",
       "category": "entry",
       "role": "router",
       "license": "MIT"
     },
     "yl-writing": {
-      "version": "3.6.0",
+      "version": "3.7.1",
       "category": "media",
       "role": "router",
       "license": "MIT",
@@ -24,35 +32,35 @@
       "subcategory": "video"
     },
     "yl-chekhov-deep-writing": {
-      "version": "3.4.1",
+      "version": "3.4.2",
       "category": "media",
       "role": "member",
       "license": "Apache-2.0 AND CC-BY-4.0 AND CC-BY-SA-4.0",
       "subcategory": "writing"
     },
     "yl-write-impact-wechat": {
-      "version": "3.5.0",
+      "version": "3.5.2",
       "category": "media",
       "role": "member",
       "license": "MIT",
       "subcategory": "writing"
     },
     "yl-remotion-talking-head-editor": {
-      "version": "3.11.1",
+      "version": "3.11.2",
       "category": "media",
       "role": "member",
       "license": "MIT",
       "subcategory": "video"
     },
     "yl-short-video-covers": {
-      "version": "3.3.1",
+      "version": "3.3.2",
       "category": "media",
       "role": "member",
       "license": "MIT",
       "subcategory": "video"
     },
     "yl-write-voice-led-wechat": {
-      "version": "3.5.0",
+      "version": "3.5.1",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -214,7 +222,7 @@
       "subcategory": "video"
     },
     "yl-douyin-publisher": {
-      "version": "1.4.3",
+      "version": "1.4.4",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -277,7 +285,7 @@
       "subcategory": "video"
     },
     "yl-wechat-moments": {
-      "version": "1.1.1",
+      "version": "1.1.2",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -303,7 +311,7 @@
       "license": "MIT"
     },
     "yl-data-driven-copy": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "media",
       "role": "member",
       "license": "MIT AND CC-BY-4.0",
@@ -311,7 +319,7 @@
       "writing_foundation": "independent"
     },
     "yl-case-to-article": {
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -360,7 +368,7 @@
       "subcategory": "api-credits"
     },
     "yl-presenter-board-style": {
-      "version": "1.1.0",
+      "version": "1.2.0",
       "category": "media",
       "role": "member",
       "license": "MIT",
@@ -378,6 +386,13 @@
       "role": "member",
       "license": "MIT",
       "subcategory": "graphics"
+    },
+    "yl-feishu-download": {
+      "version": "1.0.0",
+      "category": "office",
+      "role": "member",
+      "license": "MIT",
+      "subcategory": "file-management"
     }
   }
 }
